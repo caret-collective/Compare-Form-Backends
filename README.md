@@ -35,7 +35,7 @@ Open source form backends that you can host yourself. These services usually hav
 
 |        Provider | Sites | Forms | Submissions | Email Addresses | Private Email Address | Custom Redirect Page | Direct replies | Auto Responder | File Attachments | Domain Whitelist | Spam Protection | Web Dashboard | Email Notifications | Integrations | Webhooks | Team Collaboration | Standalone | Notes                                                                                                                         |
 | --------------: | :---: | :---: | :---------: | :-------------: | :-------------------: | :------------------: | :------------: | :------------: | :--------------: | :--------------: | :-------------: | :-----------: | :-----------------: | :----------: | :------: | :----------------: | :--------: | ----------------------------------------------------------------------------------------------------------------------------- |
-|      [Formbase] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          🤔           |       🤔        |       ⛔        |        ✅         |        🤔         |        ⛔        |       🤔       |          ✅          |      ⛔       |    ⛔     |         ⛔          |     ✅      | No documentation available. Spam protection, integrations, team support, and auto responses are apparently a work in progress |
+| [Formbase] | 🤔 | 🤔 | 🤔 | ✅ 1 per form <sup>[1.5][1.5]</sup> | ✅ <sup>[1.6][1.6]</sup> | ⛔ Return button only <sup>[1.7][1.7]</sup> | ⛔ <sup>[1.8][1.8]</sup> | ⌛ <sup>[1.9][1.9]</sup> | ✅ 1 file, 1 image <sup>[1.10][1.10]</sup> | 🤔 | ✅ Honeypot, disposable email detection <sup>[1.12][1.12]</sup> | ✅ <sup>[1.13][1.13]</sup> | ✅ <sup>[1.14][1.14]</sup> | ⌛ Zapier, Notion <sup>[1.15][1.15]</sup> | 🤔 | ⌛ <sup>[1.17][1.17]</sup> | ✅ <sup>[1.18][1.18]</sup> |  |
 |        [formie] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          ✅           |       🤔        |       🤔        |        🤔         |        ⛔         |    reCAPTCHA    |       ✅       |          ✅          |      ⛔       |    ⛔     |         ✅          |     ✅      | No documentation available. Sign in with GitHub or Google required                                                            |
 |       [Formify] |   🤔   |   🤔   |      🤔      |        🤔        |           ✅           |          🤔           |       🤔        |       ⛔        |        ⛔         |        ⛔         |        ⛔        |       ✅       |          ✅          |      ⛔       |    ⛔     |         ⛔          |     ✅      | Sign in with GitHub or Google required                                                                                        |
 |      [MailBear] |   ∞   |   ∞   |      ∞      |        ∞        |           ✅           |          🤔           |       🤔        |       ⛔        |        🤔         |        ✅         |        ⛔        |       ⛔       |          ✅          |      ⛔       |    ⛔     |         ⛔          |     ✅      | API only (no dashboard)                                                                                                       |
@@ -79,8 +79,9 @@ Free plans from popular font backend providers. Trial plans are also included in
 | ------ | ------------------------------------------------------ |
 | ✅      | This feature is supported                              |
 | ⛔      | This feature is not supported                          |
+| ⌛      | The provider lists this feature as coming soon         |
 | 🤔      | Feature support is unclear                             |
-| 🛠️      | Feature support is unclear. This is a work in progress |
+| 🛠️      | This feature has not been checked yet                  |
 
 
 ### Columns
@@ -135,7 +136,7 @@ I appreciate the support!
 [Basin]: https://usebasin.com/
 [Form.taxi]: https://form.taxi/
 [FormBackend]: https://www.formbackend.com/
-[Formbase]: https://beta.formbase.dev/
+[Formbase]: https://formbase.dev/
 [Formcake]: https://formcake.com/
 [Formcarry]: https://formcarry.com/
 [Formgong]: https://formgong.com/
@@ -157,3 +158,17 @@ I appreciate the support!
 [Static Forms]: https://www.staticforms.xyz/
 [Tally]: https://tally.so/
 [Un-static]: https://un-static.com/
+
+<!-- Formbase official references -->
+[1.5]: https://docs.formbase.dev/settings/default-recipient-email
+[1.6]: https://docs.formbase.dev/getting-started/your-form-endpoint
+[1.7]: https://docs.formbase.dev/redirects/basic-redirect-setup
+[1.8]: https://github.com/eight-labs/formbase/blob/bef22ebd1ca1041e91cf22ba69d84931b453a467/packages/email/index.ts#L103-L156
+[1.9]: https://formbase.dev/#:~:text=Email%20Auto%20Response
+[1.10]: https://docs.formbase.dev/file-uploads/multiple-files
+[1.12]: https://github.com/eight-labs/formbase/blob/bef22ebd1ca1041e91cf22ba69d84931b453a467/apps/web/src/lib/spam-detection.ts#L10-L26
+[1.13]: https://docs.formbase.dev/getting-started/receiving-your-first-submission#:~:text=Open%20your%20form
+[1.14]: https://docs.formbase.dev/settings/email-notifications
+[1.15]: https://formbase.dev/#:~:text=Integrate%20with%20the%20tools%20you%20love
+[1.17]: https://formbase.dev/#:~:text=Teams
+[1.18]: https://formbase.dev/#:~:text=How%20Formbase%20Works
