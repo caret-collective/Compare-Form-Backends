@@ -53,7 +53,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [Basin] | Free <sup>[8.2][8.2]</sup> | ✅ ∞ (externally hosted) <sup>[8.3][8.3]</sup> | ✅ 1 <sup>[8.4][8.4]</sup> | ✅ 50/month <sup>[8.5][8.5]</sup> | ✅ Multiple (CC, BCC) <sup>[8.6][8.6]</sup> | ✅ <sup>[8.7][8.7]</sup> | ⛔ <sup>[8.8][8.8]</sup> | ✅ <sup>[8.9][8.9]</sup> | ⛔ <sup>[8.10][8.10]</sup> | ✅ 100 MB storage, virus scanning <sup>[8.11.1][8.11.1], [8.11.2][8.11.2]</sup> | ✅ <sup>[8.12][8.12]</sup> | ✅ Basic filtering, reCAPTCHA v2/v3, hCaptcha, Turnstile, Cloudflare WAF <sup>[8.13.1][8.13.1], [8.13.2][8.13.2]</sup> | ✅ <sup>[8.14][8.14]</sup> | ✅ Per submission, weekly summary <sup>[8.15][8.15]</sup> | ✅ Zapier <sup>[8.16][8.16]</sup> | ⛔ <sup>[8.17][8.17]</sup> | ⛔ <sup>[8.18][8.18]</sup> | ✅ <sup>[8.19][8.19]</sup> | 30-day retention. Spam does not count toward the quota. <sup>[8.20.1][8.20.1], [8.20.2][8.20.2]</sup> |       |       |       |
 | [Form.taxi] | Free <sup>[9.2][9.2]</sup> | 🤔 | ✅ 3 <sup>[9.4][9.4]</sup> | ✅ 40/month per account <sup>[9.5.1][9.5.1], [9.5.2][9.5.2]</sup> | ✅ 5 <sup>[9.6][9.6]</sup> | ✅ <sup>[9.7][9.7]</sup> | ✅ <sup>[9.8][9.8]</sup> | ✅ <sup>[9.9][9.9]</sup> | ⛔ <sup>[9.10][9.10]</sup> | ⛔ <sup>[9.11][9.11]</sup> | ✅ Skipped if hostname is missing <sup>[9.12][9.12]</sup> | ✅ Machine learning, IP blocklist, email validation, honeypot <sup>[9.13][9.13]</sup> | ✅ One-month archive, CSV, XLSX, JSON export <sup>[9.14.1][9.14.1], [9.14.2][9.14.2]</sup> | ✅ <sup>[9.15][9.15]</sup> | ✅ Zapier, Make, Pipedream, OttoKit <sup>[9.16][9.16]</sup> | ✅ JSON POST <sup>[9.17.1][9.17.1], [9.17.2][9.17.2]</sup> | 🤔 | ✅ <sup>[9.19][9.19]</sup> | Viewing submissions above the monthly quota requires an upgrade. <sup>[9.20][9.20]</sup> |       |       |       |
 | [FormBackend] | Free <sup>[10.2][10.2]</sup> | 🤔 | ✅ 1 <sup>[10.4][10.4]</sup> | ✅ 50/month <sup>[10.5][10.5]</sup> | ⛔ 0 <sup>[10.6][10.6]</sup> | ✅ <sup>[10.7][10.7]</sup> | ⛔ Customizable thank-you page only <sup>[10.8.1][10.8.1], [10.8.2][10.8.2]</sup> | ⛔ <sup>[10.9][10.9]</sup> | ⛔ <sup>[10.10][10.10]</sup> | ⛔ <sup>[10.11][10.11]</sup> | 🤔 | ⛔ <sup>[10.13][10.13]</sup> | ✅ CSV export <sup>[10.14.1][10.14.1], [10.14.2][10.14.2]</sup> | ⛔ <sup>[10.15][10.15]</sup> | ✅ Claude, Cursor (MCP) <sup>[10.16][10.16]</sup> | ⛔ <sup>[10.17][10.17]</sup> | ⛔ <sup>[10.18][10.18]</sup> | ✅ <sup>[10.19][10.19]</sup> | Optional auto-deletion after 7, 14 or 30 days. <sup>[10.20][10.20]</sup> |       |       |       |
-|      [Formcake] |            Free             |   🛠️   |   2   | 10 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
+| [Formcake] | Free <sup>[11.2][11.2]</sup> | ✅ ∞ <sup>[11.3][11.3]</sup> | ✅ 2 <sup>[11.4][11.4]</sup> | ✅ 10/month <sup>[11.5][11.5]</sup> | ⛔ 0 <sup>[11.6.1][11.6.1], [11.6.2][11.6.2]</sup> | ✅ <sup>[11.7][11.7]</sup> | ✅ HTML forms only <sup>[11.8][11.8]</sup> | ⛔ <sup>[11.9.1][11.9.1], [11.9.2][11.9.2]</sup> | ⛔ <sup>[11.10.1][11.10.1], [11.10.2][11.10.2]</sup> | ⛔ <sup>[11.11][11.11]</sup> | ✅ Domains, subdomains <sup>[11.12][11.12]</sup> | ✅ Honeypot <sup>[11.13.1][11.13.1], [11.13.2][11.13.2]</sup> | ✅ Submission filtering <sup>[11.14][11.14]</sup> | ⛔ <sup>[11.15.1][11.15.1], [11.15.2][11.15.2]</sup> | ⛔ <sup>[11.16.1][11.16.1], [11.16.2][11.16.2]</sup> | ⛔ <sup>[11.17.1][11.17.1], [11.17.2][11.17.2]</sup> | 🤔 | ✅ <sup>[11.19][11.19]</sup> | 90-day retention. Spam does not count toward the quota. <sup>[11.20.1][11.20.1], [11.20.2][11.20.2]</sup> |       |       |       |
 |     [Formcarry] |            Baby             |   🛠️   |   1   | 50 / month  |        🛠️        |           🛠️           |          ⛔           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |      [Formgong] |             Free            |   ∞   |   ∞   | 250 / month |        3        |           ✅           |          ✅           |       ✅        |       ⛔        |                 ✅                 |        ✅         |                           Honeypot, Cloudflare Turnstile, spam filters                           |       ✅       |          ✅          | Telegram, Discord, Slack, Google Sheets, Notion, Mailchimp | 3 per form |         ⛔          |     ✅      | Data stored in the EU. A form can be set to keep nothing after delivery. |       |       |       |
 |      [FormKeep] |            Free             |   🛠️   |   ∞   | 50 / month  |        🛠️        |           🛠️           |          ⛔           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -363,3 +363,31 @@ I appreciate the support!
 [10.18]: https://www.formbackend.com/pricing#:~:text=Collaborators
 [10.19]: https://www.formbackend.com/documentation/getting-started#when-a-form-endpoint-is-the-right-tool
 [10.20]: https://www.formbackend.com/documentation/features/form-settings-and-data-retention#data-retention
+
+<!-- Formcake official references -->
+[11.2]: https://formcake.com/register#:~:text=Welcome%20to%20Formcake%21
+[11.3]: https://formcake.com/documentation/forms#:~:text=the%20form%20is%20open%20to%20submissions%20from%20any%20source
+[11.4]: https://formcake.com/register#:~:text=2%20Forms
+[11.5]: https://formcake.com/register#:~:text=10%20Submissions%20%2F%20month
+[11.6.1]: https://formcake.com/register#:~:text=0%20Actions%20%2F%20Form
+[11.6.2]: https://formcake.com/documentation/actions#email-notification-action
+[11.7]: https://formcake.com/documentation#quick-start
+[11.8]: https://formcake.com/documentation/forms#submission-responses
+[11.9.1]: https://formcake.com/register#:~:text=0%20Actions%20%2F%20Form
+[11.9.2]: https://formcake.com/documentation/actions#email-template-action
+[11.10.1]: https://formcake.com/register#:~:text=0%20Actions%20%2F%20Form
+[11.10.2]: https://formcake.com/documentation/actions#email-template-action
+[11.11]: https://formcake.com/register#:~:text=File%20Upload
+[11.12]: https://formcake.com/documentation/forms#:~:text=Whitelisted%20Domains
+[11.13.1]: https://formcake.com/register#:~:text=Basic%20Spam%20Protection
+[11.13.2]: https://formcake.com/documentation/forms#spam
+[11.14]: https://formcake.com/changelog#:~:text=Submissions%20can%20be%20filtered%20through%20the%20form%20UI
+[11.15.1]: https://formcake.com/register#:~:text=0%20Actions%20%2F%20Form
+[11.15.2]: https://formcake.com/documentation/actions#email-notification-action
+[11.16.1]: https://formcake.com/register#:~:text=0%20Actions%20%2F%20Form
+[11.16.2]: https://formcake.com/documentation/actions#zapier-action
+[11.17.1]: https://formcake.com/register#:~:text=0%20Actions%20%2F%20Form
+[11.17.2]: https://formcake.com/documentation/actions#webhook-action
+[11.19]: https://formcake.com/documentation#introduction
+[11.20.1]: https://formcake.com/register#:~:text=90%20Days%20Submission%20Retention
+[11.20.2]: https://formcake.com/documentation/forms#spam
