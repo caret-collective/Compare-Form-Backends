@@ -55,7 +55,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [FormBackend] | Free <sup>[10.2][10.2]</sup> | 🤔 | ✅ 1 <sup>[10.4][10.4]</sup> | ✅ 50/month <sup>[10.5][10.5]</sup> | ⛔ 0 <sup>[10.6][10.6]</sup> | ✅ <sup>[10.7][10.7]</sup> | ⛔ Customizable thank-you page only <sup>[10.8.1][10.8.1], [10.8.2][10.8.2]</sup> | ⛔ <sup>[10.9][10.9]</sup> | ⛔ <sup>[10.10][10.10]</sup> | ⛔ <sup>[10.11][10.11]</sup> | 🤔 | ⛔ <sup>[10.13][10.13]</sup> | ✅ CSV export <sup>[10.14.1][10.14.1], [10.14.2][10.14.2]</sup> | ⛔ <sup>[10.15][10.15]</sup> | ✅ Claude, Cursor (MCP) <sup>[10.16][10.16]</sup> | ⛔ <sup>[10.17][10.17]</sup> | ⛔ <sup>[10.18][10.18]</sup> | ✅ <sup>[10.19][10.19]</sup> | Optional auto-deletion after 7, 14 or 30 days. <sup>[10.20][10.20]</sup> |       |       |       |
 | [Formcake] | Free <sup>[11.2][11.2]</sup> | ✅ ∞ <sup>[11.3][11.3]</sup> | ✅ 2 <sup>[11.4][11.4]</sup> | ✅ 10/month <sup>[11.5][11.5]</sup> | ⛔ 0 <sup>[11.6.1][11.6.1], [11.6.2][11.6.2]</sup> | ✅ <sup>[11.7][11.7]</sup> | ✅ HTML forms only <sup>[11.8][11.8]</sup> | ⛔ <sup>[11.9.1][11.9.1], [11.9.2][11.9.2]</sup> | ⛔ <sup>[11.10.1][11.10.1], [11.10.2][11.10.2]</sup> | ⛔ <sup>[11.11][11.11]</sup> | ✅ Domains, subdomains <sup>[11.12][11.12]</sup> | ✅ Honeypot <sup>[11.13.1][11.13.1], [11.13.2][11.13.2]</sup> | ✅ Submission filtering <sup>[11.14][11.14]</sup> | ⛔ <sup>[11.15.1][11.15.1], [11.15.2][11.15.2]</sup> | ⛔ <sup>[11.16.1][11.16.1], [11.16.2][11.16.2]</sup> | ⛔ <sup>[11.17.1][11.17.1], [11.17.2][11.17.2]</sup> | 🤔 | ✅ <sup>[11.19][11.19]</sup> | 90-day retention. Spam does not count toward the quota. <sup>[11.20.1][11.20.1], [11.20.2][11.20.2]</sup> |       |       |       |
 | [Formcarry] | Baby <sup>[12.2][12.2]</sup> | 🤔 | ✅ 1 <sup>[12.4][12.4]</sup> | ✅ 50/month, including spam <sup>[12.5.1][12.5.1], [12.5.2][12.5.2]</sup> | 🤔 | ✅ <sup>[12.7][12.7]</sup> | ⛔ <sup>[12.8][12.8]</sup> | ✅ <sup>[12.9][12.9]</sup> | ⛔ <sup>[12.10][12.10]</sup> | ⛔ <sup>[12.11][12.11]</sup> | 🤔 | ✅ Automatic filtering, honeypot, Google reCAPTCHA, rate limiting (1 submission/15s per form per IP) <sup>[12.13.1][12.13.1], [12.13.2][12.13.2]</sup> | ✅ Spam filtering <sup>[12.14][12.14]</sup> | ✅ <sup>[12.15][12.15]</sup> | ✅ Claude, ChatGPT, Cursor (MCP only) <sup>[12.16.1][12.16.1], [12.16.2][12.16.2]</sup> | 🤔 | 🤔 | ✅ <sup>[12.19][12.19]</sup> | Up to 1,900 excess submissions held until next month or an upgrade. <sup>[12.20][12.20]</sup> |       |       |       |
-|      [Formgong] |             Free            |   ∞   |   ∞   | 250 / month |        3        |           ✅           |          ✅           |       ✅        |       ⛔        |                 ✅                 |        ✅         |                           Honeypot, Cloudflare Turnstile, spam filters                           |       ✅       |          ✅          | Telegram, Discord, Slack, Google Sheets, Notion, Mailchimp | 3 per form |         ⛔          |     ✅      | Data stored in the EU. A form can be set to keep nothing after delivery. |       |       |       |
+| [Formgong] | Free <sup>[13.2][13.2]</sup> | 🤔 | ✅ ∞ <sup>[13.4][13.4]</sup> | ✅ 250/month <sup>[13.5][13.5]</sup> | ✅ 3 per form <sup>[13.6][13.6]</sup> | ✅ <sup>[13.7][13.7]</sup> | ✅ <sup>[13.8][13.8]</sup> | ✅ <sup>[13.9][13.9]</sup> | ⛔ <sup>[13.10][13.10]</sup> | ✅ 3 files, 1 GiB storage. 100 MB/file with files.js, 5 MB/file and 10 MB total without it. <sup>[13.11][13.11]</sup> | ✅ <sup>[13.12][13.12]</sup> | ✅ Honeypot, Turnstile, burst detection, fill-time checks, proof of work, location, disposable email, alphabet and repeat filters <sup>[13.13][13.13]</sup> | ✅ Inbox, analytics, CSV export <sup>[13.14.1][13.14.1], [13.14.2][13.14.2]</sup> | ✅ <sup>[13.15][13.15]</sup> | ✅ Telegram, Slack, Discord, Make, n8n, Zapier, KeyCRM, Google Sheets, Notion, Mailchimp, Klaviyo, Brevo, MailerLite, Kit <sup>[13.16.1][13.16.1], [13.16.2][13.16.2], [13.16.3][13.16.3], [13.16.4][13.16.4]</sup> | ✅ 3 per form, signed JSON, 5 retries <sup>[13.17][13.17]</sup> | ⛔ <sup>[13.18][13.18]</sup> | ✅ <sup>[13.19][13.19]</sup> | EU storage. 30-day retention or deletion after delivery without uploads. <sup>[13.20.1][13.20.1], [13.20.2][13.20.2]</sup> |       |       |       |
 |      [FormKeep] |            Free             |   🛠️   |   ∞   | 50 / month  |        🛠️        |           🛠️           |          ⛔           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |     [Formspark] |            Free             |   1   |   ∞   |     250     |        ∞        |           🛠️           |          ✅           |       ✅        |       ⛔        | 3000 with free Uploadcare account |        ⛔         | Botpoison, reCAPTCHA, hCaptcha, Turnstile, Akismet, Custom spam words, Honeypot, Custom honeypot |       🛠️       |          🛠️          | Slack, UTM parameter, Zapier, Make, Integromat |    ✅     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |     [Formspree] |            Free             |   ∞   |   ∞   | 50 / month  |        2        |           🛠️           |          ⛔           |       ✅        |       ⛔        |                 ⛔                 |        ✅         |                       Formshield spam filter, reCAPTCHA, custom reCAPTCHA                        |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -410,3 +410,28 @@ I appreciate the support!
 [12.16.2]: https://formcarry.com/pricing#:~:text=Can%20AI%20apps%20like%20Claude
 [12.19]: https://formcarry.com/docs/introduction
 [12.20]: https://formcarry.com/docs/what-every-form-needs#limits
+
+<!-- Formgong official references -->
+[13.2]: https://formgong.com/en/pricing/#features
+[13.4]: https://formgong.com/llms.txt#:~:text=unlimited%20forms
+[13.5]: https://formgong.com/en/pricing/#features
+[13.6]: https://formgong.com/en/pricing/#features
+[13.7]: https://formgong.com/en/docs/html/#:~:text=fk_your_access_key
+[13.8]: https://formgong.com/en/docs/html/#:~:text=To%20send%20visitors%20to%20another%20site
+[13.9]: https://formgong.com/#:~:text=Reply-To%20is%20the%20visitor
+[13.10]: https://formgong.com/en/pricing/#features
+[13.11]: https://formgong.com/en/docs/html/#files
+[13.12]: https://formgong.com/en/pricing/#:~:text=Restrict%20a%20form%20to%20your%20own%20domain
+[13.13]: https://formgong.com/llms.txt#:~:text=burst%20detection
+[13.14.1]: https://formgong.com/en/pricing/#:~:text=Full%20analytics
+[13.14.2]: https://formgong.com/llms.txt#:~:text=CSV%20export
+[13.15]: https://formgong.com/llms.txt#:~:text=email%20on%20every%20submission
+[13.16.1]: https://formgong.com/en/integrations/#how-it-works
+[13.16.2]: https://formgong.com/en/integrations/google-sheets/
+[13.16.3]: https://formgong.com/en/integrations/notion/
+[13.16.4]: https://formgong.com/en/docs/marketing-lists/
+[13.17]: https://formgong.com/en/integrations/webhooks/
+[13.18]: https://formgong.com/en/pricing/#features
+[13.19]: https://formgong.com/en/docs/html/
+[13.20.1]: https://formgong.com/en/pricing/#features
+[13.20.2]: https://formgong.com/llms.txt#:~:text=a%20form%20can%20delete%20what%20people%20wrote
