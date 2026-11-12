@@ -51,7 +51,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | --------------: | :-------------------------: | :---: | :---: | :---------: | :-------------: | :-------------------: | :------------------: | :------------: | :------------: | :-------------------------------: | :--------------: | :----------------------------------------------------------------------------------------------: | :-----------: | :-----------------: | :--------------------------------------------: | :------: | :----------------: | :--------: | ----- | :---: | :---: | :---: |
 | [99Inbound] | Free <sup>[7.2][7.2]</sup> | 🤔 | ✅ 2 <sup>[7.4][7.4]</sup> | ✅ 100/month per account <sup>[7.5][7.5]</sup> | 🤔 | ✅ <sup>[7.7][7.7]</sup> | 🤔 | 🤔 | ⛔ <sup>[7.10][7.10]</sup> | 🤔 | 🤔 | ✅ Honeypot (endpoints), automatic filtering (form builder) <sup>[7.13][7.13]</sup> | ✅ <sup>[7.14][7.14]</sup> | ✅ Basic <sup>[7.15][7.15]</sup> | ✅ Slack <sup>[7.16][7.16]</sup> | ⛔ <sup>[7.17][7.17]</sup> | 🤔 | ✅ <sup>[7.19][7.19]</sup> | 50% extra entries the first month over quota. <sup>[7.20][7.20]</sup> |       |       |       |
 | [Basin] | Free <sup>[8.2][8.2]</sup> | ✅ ∞ (externally hosted) <sup>[8.3][8.3]</sup> | ✅ 1 <sup>[8.4][8.4]</sup> | ✅ 50/month <sup>[8.5][8.5]</sup> | ✅ Multiple (CC, BCC) <sup>[8.6][8.6]</sup> | ✅ <sup>[8.7][8.7]</sup> | ⛔ <sup>[8.8][8.8]</sup> | ✅ <sup>[8.9][8.9]</sup> | ⛔ <sup>[8.10][8.10]</sup> | ✅ 100 MB storage, virus scanning <sup>[8.11.1][8.11.1], [8.11.2][8.11.2]</sup> | ✅ <sup>[8.12][8.12]</sup> | ✅ Basic filtering, reCAPTCHA v2/v3, hCaptcha, Turnstile, Cloudflare WAF <sup>[8.13.1][8.13.1], [8.13.2][8.13.2]</sup> | ✅ <sup>[8.14][8.14]</sup> | ✅ Per submission, weekly summary <sup>[8.15][8.15]</sup> | ✅ Zapier <sup>[8.16][8.16]</sup> | ⛔ <sup>[8.17][8.17]</sup> | ⛔ <sup>[8.18][8.18]</sup> | ✅ <sup>[8.19][8.19]</sup> | 30-day retention. Spam does not count toward the quota. <sup>[8.20.1][8.20.1], [8.20.2][8.20.2]</sup> |       |       |       |
-|     [Form.taxi] |            Free             |   🛠️   |   3   | 40 / month  |        5        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
+| [Form.taxi] | Free <sup>[9.2][9.2]</sup> | 🤔 | ✅ 3 <sup>[9.4][9.4]</sup> | ✅ 40/month per account <sup>[9.5.1][9.5.1], [9.5.2][9.5.2]</sup> | ✅ 5 <sup>[9.6][9.6]</sup> | ✅ <sup>[9.7][9.7]</sup> | ✅ <sup>[9.8][9.8]</sup> | ✅ <sup>[9.9][9.9]</sup> | ⛔ <sup>[9.10][9.10]</sup> | ⛔ <sup>[9.11][9.11]</sup> | ✅ Skipped if hostname is missing <sup>[9.12][9.12]</sup> | ✅ Machine learning, IP blocklist, email validation, honeypot <sup>[9.13][9.13]</sup> | ✅ One-month archive, CSV, XLSX, JSON export <sup>[9.14.1][9.14.1], [9.14.2][9.14.2]</sup> | ✅ <sup>[9.15][9.15]</sup> | ✅ Zapier, Make, Pipedream, OttoKit <sup>[9.16][9.16]</sup> | ✅ JSON POST <sup>[9.17.1][9.17.1], [9.17.2][9.17.2]</sup> | 🤔 | ✅ <sup>[9.19][9.19]</sup> | Viewing submissions above the monthly quota requires an upgrade. <sup>[9.20][9.20]</sup> |       |       |       |
 |   [FormBackend] |            Free             |   🛠️   |   1   | 50 / month  |        🛠️        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |      [Formcake] |            Free             |   🛠️   |   2   | 10 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |     [Formcarry] |            Baby             |   🛠️   |   1   | 50 / month  |        🛠️        |           🛠️           |          ⛔           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -320,3 +320,25 @@ I appreciate the support!
 [8.19]: https://docs.usebasin.com/getting-started/how-basin-works/#basin-forms
 [8.20.1]: https://docs.usebasin.com/plan-comparison/#quick-comparison
 [8.20.2]: https://docs.usebasin.com/plan-comparison/#plan-features-comparison
+
+<!-- Form.taxi official references -->
+[9.2]: https://form.taxi/en/plans#plans
+[9.4]: https://form.taxi/en/plans#plans
+[9.5.1]: https://form.taxi/en/plans#plans
+[9.5.2]: https://docs.form.taxi/en/limitations#membership
+[9.6]: https://form.taxi/en/plans#plans
+[9.7]: https://docs.form.taxi/en/form-setup#_3-connect-the-form
+[9.8]: https://docs.form.taxi/en/form-settings#success-page
+[9.9]: https://docs.form.taxi/en/email-notifications#reply-address
+[9.10]: https://form.taxi/en/plans#plans
+[9.11]: https://form.taxi/en/plans#plans
+[9.12]: https://docs.form.taxi/en/spam-protection#domains
+[9.13]: https://docs.form.taxi/en/spam-protection#spamfilter
+[9.14.1]: https://form.taxi/en/plans#plans
+[9.14.2]: https://docs.form.taxi/en/export#formats
+[9.15]: https://form.taxi/en/plans#features
+[9.16]: https://docs.form.taxi/en/automation-tools#services
+[9.17.1]: https://form.taxi/en/plans#plans
+[9.17.2]: https://docs.form.taxi/en/webhooks#submission-data
+[9.19]: https://github.com/formtaxi/html-form-snippets#what-is-formtaxi
+[9.20]: https://form.taxi/en/plans#faq-3
