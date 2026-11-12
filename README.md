@@ -49,7 +49,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 
 |        Provider |            Plan             | Sites | Forms | Submissions | Email Addresses | Private Email Address | Custom Redirect Page | Direct replies | Auto Responder |         File Attachments          | Domain Whitelist |                                         Spam Protection                                          | Web Dashboard | Email Notifications |                  Integrations                  | Webhooks | Team Collaboration | Standalone | Notes |       |       |       |
 | --------------: | :-------------------------: | :---: | :---: | :---------: | :-------------: | :-------------------: | :------------------: | :------------: | :------------: | :-------------------------------: | :--------------: | :----------------------------------------------------------------------------------------------: | :-----------: | :-----------------: | :--------------------------------------------: | :------: | :----------------: | :--------: | ----- | :---: | :---: | :---: |
-|     [99Inbound] |            Free             |   🛠️   |   2   | 100 / month |        🛠️        |           🛠️           |          ⛔           |       🛠️        |       ⛔        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                     Slack                      |    ⛔     |         🛠️          |     ✅      | 🛠️     |       |       |       |
+| [99Inbound] | Free <sup>[7.2][7.2]</sup> | 🤔 | ✅ 2 <sup>[7.4][7.4]</sup> | ✅ 100/month per account <sup>[7.5][7.5]</sup> | 🤔 | ✅ <sup>[7.7][7.7]</sup> | 🤔 | 🤔 | ⛔ <sup>[7.10][7.10]</sup> | 🤔 | 🤔 | ✅ Honeypot (endpoints), automatic filtering (form builder) <sup>[7.13][7.13]</sup> | ✅ <sup>[7.14][7.14]</sup> | ✅ Basic <sup>[7.15][7.15]</sup> | ✅ Slack <sup>[7.16][7.16]</sup> | ⛔ <sup>[7.17][7.17]</sup> | 🤔 | ✅ <sup>[7.19][7.19]</sup> | 50% extra entries the first month over quota. <sup>[7.20][7.20]</sup> |       |       |       |
 |         [Basin] |            Free             |   1   |   1   | 50 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                     Zapier                     |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |     [Form.taxi] |            Free             |   🛠️   |   3   | 40 / month  |        5        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |   [FormBackend] |            Free             |   🛠️   |   1   | 50 / month  |        🛠️        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -282,3 +282,17 @@ I appreciate the support!
 [26.18]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L79-L86
 [26.19]: https://sendm8.com/docs/#basic-form
 [26.20]: https://sendm8.com/docs/#zero-signup
+
+<!-- 99Inbound official references -->
+[7.2]: https://www.99inbound.com/#pricing
+[7.4]: https://www.99inbound.com/#pricing
+[7.5]: https://docs.99inbound.com/concepts/limits/#form-submission-limits
+[7.7]: https://docs.99inbound.com/form-endpoints/installation/#example
+[7.10]: https://www.99inbound.com/#pricing
+[7.13]: https://docs.99inbound.com/form-building/spam-forms/#form-builder-spam-prevention
+[7.14]: https://docs.99inbound.com/concepts/limits/#form-submission-limits
+[7.15]: https://www.99inbound.com/#pricing
+[7.16]: https://www.99inbound.com/#pricing
+[7.17]: https://www.99inbound.com/#pricing
+[7.19]: https://docs.99inbound.com/form-endpoints/installation/#about-form-endpoints
+[7.20]: https://docs.99inbound.com/concepts/limits/#first-time-overage-forgiveness
