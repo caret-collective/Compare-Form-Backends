@@ -36,7 +36,7 @@ Open source form backends that you can host yourself. These services usually hav
 |        Provider | Sites | Forms | Submissions | Email Addresses | Private Email Address | Custom Redirect Page | Direct replies | Auto Responder | File Attachments | Domain Whitelist | Spam Protection | Web Dashboard | Email Notifications | Integrations | Webhooks | Team Collaboration | Standalone | Notes                                                                                                                         |
 | --------------: | :---: | :---: | :---------: | :-------------: | :-------------------: | :------------------: | :------------: | :------------: | :--------------: | :--------------: | :-------------: | :-----------: | :-----------------: | :----------: | :------: | :----------------: | :--------: | ----------------------------------------------------------------------------------------------------------------------------- |
 | [Formbase] | 🤔 | 🤔 | 🤔 | ✅ 1 per form <sup>[1.5][1.5]</sup> | ✅ <sup>[1.6][1.6]</sup> | ⛔ Return button only <sup>[1.7][1.7]</sup> | ⛔ <sup>[1.8][1.8]</sup> | ⌛ <sup>[1.9][1.9]</sup> | ✅ 1 file, 1 image <sup>[1.10][1.10]</sup> | 🤔 | ✅ Honeypot, disposable email detection <sup>[1.12][1.12]</sup> | ✅ <sup>[1.13][1.13]</sup> | ✅ <sup>[1.14][1.14]</sup> | ⌛ Zapier, Notion <sup>[1.15][1.15]</sup> | 🤔 | ⌛ <sup>[1.17][1.17]</sup> | ✅ <sup>[1.18][1.18]</sup> |  |
-|        [formie] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          ✅           |       🤔        |       🤔        |        🤔         |        ⛔         |    reCAPTCHA    |       ✅       |          ✅          |      ⛔       |    ⛔     |         ✅          |     ✅      | No documentation available. Sign in with GitHub or Google required                                                            |
+| [formie] | 🤔 | 🤔 | 🤔 | ✅ Owner, team members <sup>[2.5][2.5]</sup> | ✅ <sup>[2.6][2.6]</sup> | ✅ <sup>[2.7][2.7]</sup> | ⛔ <sup>[2.8][2.8]</sup> | 🤔 | 🤔 | 🤔 | ✅ reCAPTCHA <sup>[2.12][2.12]</sup> | ✅ <sup>[2.13][2.13]</sup> | ✅ <sup>[2.14][2.14]</sup> | 🤔 | 🤔 | ✅ <sup>[2.17][2.17]</sup> | ✅ <sup>[2.18][2.18]</sup> | Sign in with GitHub or Google. <sup>[2.19][2.19]</sup> |
 |       [Formify] |   🤔   |   🤔   |      🤔      |        🤔        |           ✅           |          🤔           |       🤔        |       ⛔        |        ⛔         |        ⛔         |        ⛔        |       ✅       |          ✅          |      ⛔       |    ⛔     |         ⛔          |     ✅      | Sign in with GitHub or Google required                                                                                        |
 |      [MailBear] |   ∞   |   ∞   |      ∞      |        ∞        |           ✅           |          🤔           |       🤔        |       ⛔        |        🤔         |        ✅         |        ⛔        |       ⛔       |          ✅          |      ⛔       |    ⛔     |         ⛔          |     ✅      | API only (no dashboard)                                                                                                       |
 | [OpenformStack] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          ✅           |       🤔        |       ✅        |        🤔         |        🤔         |     ByeSpam     |       ✅       |          ✅          | Yes, unknown |    🤔     |         ⛔          |     ✅      | No documentation available. Sign in with Google required                                                                      |
@@ -143,7 +143,7 @@ I appreciate the support!
 [Formcake]: https://formcake.com/
 [Formcarry]: https://formcarry.com/
 [Formgong]: https://formgong.com/
-[formie]: https://formie.dev/
+[formie]: https://github.com/kierianlee/formie
 [Formify]: https://formify.vercel.app/
 [FormKeep]: https://formkeep.com/
 [Formspark]: https://www.formspark.io/
@@ -177,3 +177,15 @@ I appreciate the support!
 [1.15]: https://formbase.dev/#:~:text=Integrate%20with%20the%20tools%20you%20love
 [1.17]: https://formbase.dev/#:~:text=Teams
 [1.18]: https://formbase.dev/#:~:text=How%20Formbase%20Works
+
+<!-- formie official references -->
+[2.5]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/src/app/form/%5Bid%5D/route.ts#L96-L109
+[2.6]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L31-L39
+[2.7]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/src/app/form/%5Bid%5D/route.ts#L141-L145
+[2.8]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/src/app/form/%5Bid%5D/route.ts#L95-L133
+[2.12]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/src/app/form/%5Bid%5D/route.ts#L52-L66
+[2.13]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L21-L22
+[2.14]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L24
+[2.17]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L26
+[2.18]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L31-L39
+[2.19]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/src/auth.ts#L12-L32
