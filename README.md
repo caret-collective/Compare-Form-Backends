@@ -107,7 +107,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | **Notes**                | Other information                                                                                                                                                                                            |
 
 
-## 🤝Contributing
+## 🤝 Contributing
 
 Contributions, issues, and forks are welcome.
 
