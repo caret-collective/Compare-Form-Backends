@@ -39,7 +39,7 @@ Open source form backends that you can host yourself. These services usually hav
 | [Formify] | 🤔 | 🤔 | 🤔 | ✅ 1 (owner) <sup>[3.5][3.5]</sup> | ✅ <sup>[3.6][3.6]</sup> | ⛔ Inline success message <sup>[3.7][3.7]</sup> | ⛔ <sup>[3.8][3.8]</sup> | ⛔ <sup>[3.9][3.9]</sup> | ⛔ <sup>[3.10][3.10]</sup> | 🤔 | 🤔 | ✅ <sup>[3.13][3.13]</sup> | ✅ <sup>[3.14][3.14]</sup> | 🤔 | 🤔 | 🤔 | ✅ <sup>[3.18][3.18]</sup> | Sign in with GitHub or Google. <sup>[3.19][3.19]</sup> |
 | [formie] | 🤔 | 🤔 | 🤔 | ✅ Owner, team members <sup>[2.5][2.5]</sup> | ✅ <sup>[2.6][2.6]</sup> | ✅ <sup>[2.7][2.7]</sup> | ⛔ <sup>[2.8][2.8]</sup> | 🤔 | 🤔 | 🤔 | ✅ reCAPTCHA <sup>[2.12][2.12]</sup> | ✅ <sup>[2.13][2.13]</sup> | ✅ <sup>[2.14][2.14]</sup> | 🤔 | 🤔 | ✅ <sup>[2.17][2.17]</sup> | ✅ <sup>[2.18][2.18]</sup> | Sign in with GitHub or Google. <sup>[2.19][2.19]</sup> |
 | [MailBear] | ✅ ∞ (wildcard) <sup>[4.2][4.2]</sup> | ✅ ∞ <sup>[4.3][4.3]</sup> | 🤔 | ✅ Multiple <sup>[4.5][4.5]</sup> | ✅ <sup>[4.6][4.6]</sup> | ⛔ JSON response <sup>[4.7][4.7]</sup> | ✅ <sup>[4.8][4.8]</sup> | ⛔ <sup>[4.9][4.9]</sup> | ⛔ <sup>[4.10][4.10]</sup> | ✅ <sup>[4.11][4.11]</sup> | ✅ Rate limiting (5 requests/min per IP) <sup>[4.12.1][4.12.1], [4.12.2][4.12.2]</sup> | ✅ Grafana (metrics only) <sup>[4.13][4.13]</sup> | ✅ <sup>[4.14][4.14]</sup> | ✅ Prometheus, Grafana <sup>[4.15][4.15]</sup> | 🤔 | 🤔 | ✅ <sup>[4.18][4.18]</sup> | Email, subject and content are required. <sup>[4.19][4.19]</sup> |
-| [OpenformStack] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          ✅           |       🤔        |       ✅        |        🤔         |        🤔         |     ByeSpam     |       ✅       |          ✅          | Yes, unknown |    🤔     |         ⛔          |     ✅      | No documentation available. Sign in with Google required                                                                      |
+| [OpenformStack] | 🤔 | ✅ ∞ <sup>[5.3][5.3]</sup> | 🤔 | ✅ Multiple <sup>[5.5][5.5]</sup> | ✅ <sup>[5.6][5.6]</sup> | ✅ <sup>[5.7][5.7]</sup> | ⛔ <sup>[5.8.1][5.8.1], [5.8.2][5.8.2]</sup> | ✅ Custom subject, message <sup>[5.9][5.9]</sup> | ⛔ <sup>[5.10][5.10]</sup> | ⛔ <sup>[5.11][5.11]</sup> | ✅ ByeSpam, honeypot, rate limiting (5 requests/min per IP) <sup>[5.12.1][5.12.1], [5.12.2][5.12.2]</sup> | ✅ Inbox, spam folder, CSV export <sup>[5.13][5.13]</sup> | ✅ <sup>[5.14][5.14]</sup> | 🤔 | ✅ <sup>[5.16][5.16]</sup> | ✅ Shared workspaces <sup>[5.17][5.17]</sup> | ✅ <sup>[5.18][5.18]</sup> | Google sign-in required. <sup>[5.19][5.19]</sup> |
 |        [sendm8] |   ∞   |  100  | 1,000 / month per form |       10       |           ✅           |          ✅           |       ✅        |       ⛔        | 5 MB / file, 10 MB / submission |        ✅         | Honeypot, rate limits, heuristics, Workers AI spam score, Cloudflare Turnstile |       ✅       |          ✅          | Discord, Slack, Telegram |    ✅     |         ⛔          |     ✅      | AGPL-3.0. Runs on Cloudflare Workers (free plan) or Docker. Limits shown are for the public instance at sendm8.com and are configurable when self-hosting. Also works without an account by posting to `/f/you@example.com` (lower monthly cap). |
 
 
@@ -157,7 +157,7 @@ I appreciate the support!
 [MailBear]: https://github.com/DenBeke/mailbear
 [Minuteform]: https://minuteform.pages.dev/
 [Netlify Forms]: https://www.netlify.com/platform/core/forms/
-[Openformstack]: https://openformstack.com/
+[OpenformStack]: https://github.com/naveennaidu/OpenformStack
 [Pageclip]: https://pageclip.co/
 [sendm8]: https://sendm8.com/
 [Static Forms]: https://www.staticforms.xyz/
@@ -219,3 +219,22 @@ I appreciate the support!
 [4.15]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L267-L271
 [4.18]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L14-L29
 [4.19]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/form_submission.go#L18-L45
+
+<!-- OpenformStack official references -->
+[5.3]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/pages/pricing.vue#L136-L154
+[5.5]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/components/Form/Settings.vue#L133-L149
+[5.6]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/components/Form/Setup.vue#L57-L89
+[5.7]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/server/routes/f/%5BformId%5D.ts#L121-L126
+[5.8.1]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/inngest/functions/index.ts#L1-L3
+[5.8.2]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/inngest/functions/formBackgroundJob.ts#L85-L98
+[5.9]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/components/Form/Settings.vue#L155-L183
+[5.10]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/server/routes/f/%5BformId%5D.ts#L86-L104
+[5.11]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/server/routes/f/%5BformId%5D.ts#L13-L21
+[5.12.1]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/inngest/functions/formBackgroundJob.ts#L46-L73
+[5.12.2]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/server/routes/f/%5BformId%5D.ts#L31-L51
+[5.13]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/components/Form/Submissions.vue#L4-L29
+[5.14]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/inngest/functions/formBackgroundJob.ts#L81-L96
+[5.16]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/inngest/functions/formBackgroundJob.ts#L121-L131
+[5.17]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/server/api/forms/index.post.ts#L19-L46
+[5.18]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/components/Form/Setup.vue#L83-L106
+[5.19]: https://github.com/naveennaidu/OpenformStack/blob/6eec1c882ee327efd4095ac8279543d2bcbe4b68/server/api/auth/%5B...%5D.ts#L16-L24
