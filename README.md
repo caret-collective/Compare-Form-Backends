@@ -38,7 +38,7 @@ Open source form backends that you can host yourself. These services usually hav
 | [Formbase] | 🤔 | 🤔 | 🤔 | ✅ 1 per form <sup>[1.5][1.5]</sup> | ✅ <sup>[1.6][1.6]</sup> | ⛔ Return button only <sup>[1.7][1.7]</sup> | ⛔ <sup>[1.8][1.8]</sup> | ⌛ <sup>[1.9][1.9]</sup> | ✅ 1 file, 1 image <sup>[1.10][1.10]</sup> | 🤔 | ✅ Honeypot, disposable email detection <sup>[1.12][1.12]</sup> | ✅ <sup>[1.13][1.13]</sup> | ✅ <sup>[1.14][1.14]</sup> | ⌛ Zapier, Notion <sup>[1.15][1.15]</sup> | 🤔 | ⌛ <sup>[1.17][1.17]</sup> | ✅ <sup>[1.18][1.18]</sup> |  |
 | [Formify] | 🤔 | 🤔 | 🤔 | ✅ 1 (owner) <sup>[3.5][3.5]</sup> | ✅ <sup>[3.6][3.6]</sup> | ⛔ Inline success message <sup>[3.7][3.7]</sup> | ⛔ <sup>[3.8][3.8]</sup> | ⛔ <sup>[3.9][3.9]</sup> | ⛔ <sup>[3.10][3.10]</sup> | 🤔 | 🤔 | ✅ <sup>[3.13][3.13]</sup> | ✅ <sup>[3.14][3.14]</sup> | 🤔 | 🤔 | 🤔 | ✅ <sup>[3.18][3.18]</sup> | Sign in with GitHub or Google. <sup>[3.19][3.19]</sup> |
 | [formie] | 🤔 | 🤔 | 🤔 | ✅ Owner, team members <sup>[2.5][2.5]</sup> | ✅ <sup>[2.6][2.6]</sup> | ✅ <sup>[2.7][2.7]</sup> | ⛔ <sup>[2.8][2.8]</sup> | 🤔 | 🤔 | 🤔 | ✅ reCAPTCHA <sup>[2.12][2.12]</sup> | ✅ <sup>[2.13][2.13]</sup> | ✅ <sup>[2.14][2.14]</sup> | 🤔 | 🤔 | ✅ <sup>[2.17][2.17]</sup> | ✅ <sup>[2.18][2.18]</sup> | Sign in with GitHub or Google. <sup>[2.19][2.19]</sup> |
-|      [MailBear] |   ∞   |   ∞   |      ∞      |        ∞        |           ✅           |          🤔           |       🤔        |       ⛔        |        🤔         |        ✅         |        ⛔        |       ⛔       |          ✅          |      ⛔       |    ⛔     |         ⛔          |     ✅      | API only (no dashboard)                                                                                                       |
+| [MailBear] | ✅ ∞ (wildcard) <sup>[4.2][4.2]</sup> | ✅ ∞ <sup>[4.3][4.3]</sup> | 🤔 | ✅ Multiple <sup>[4.5][4.5]</sup> | ✅ <sup>[4.6][4.6]</sup> | ⛔ JSON response <sup>[4.7][4.7]</sup> | ✅ <sup>[4.8][4.8]</sup> | ⛔ <sup>[4.9][4.9]</sup> | ⛔ <sup>[4.10][4.10]</sup> | ✅ <sup>[4.11][4.11]</sup> | ✅ Rate limiting (5 requests/min per IP) <sup>[4.12.1][4.12.1], [4.12.2][4.12.2]</sup> | ✅ Grafana (metrics only) <sup>[4.13][4.13]</sup> | ✅ <sup>[4.14][4.14]</sup> | ✅ Prometheus, Grafana <sup>[4.15][4.15]</sup> | 🤔 | 🤔 | ✅ <sup>[4.18][4.18]</sup> | Email, subject and content are required. <sup>[4.19][4.19]</sup> |
 | [OpenformStack] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          ✅           |       🤔        |       ✅        |        🤔         |        🤔         |     ByeSpam     |       ✅       |          ✅          | Yes, unknown |    🤔     |         ⛔          |     ✅      | No documentation available. Sign in with Google required                                                                      |
 |        [sendm8] |   ∞   |  100  | 1,000 / month per form |       10       |           ✅           |          ✅           |       ✅        |       ⛔        | 5 MB / file, 10 MB / submission |        ✅         | Honeypot, rate limits, heuristics, Workers AI spam score, Cloudflare Turnstile |       ✅       |          ✅          | Discord, Slack, Telegram |    ✅     |         ⛔          |     ✅      | AGPL-3.0. Runs on Cloudflare Workers (free plan) or Docker. Limits shown are for the public instance at sendm8.com and are configurable when self-hosting. Also works without an account by posting to `/f/you@example.com` (lower monthly cap). |
 
@@ -201,3 +201,21 @@ I appreciate the support!
 [2.17]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L26
 [2.18]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/README.md?plain=1#L31-L39
 [2.19]: https://github.com/kierianlee/formie/blob/25eb3d420fd528f51418ef7044cef35f973b4985/src/auth.ts#L12-L32
+
+<!-- MailBear official references -->
+[4.2]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/config.go#L109-L131
+[4.3]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L33-L35
+[4.5]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/config.go#L82-L106
+[4.6]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L8-L11
+[4.7]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/handle_form.go#L35-L41
+[4.8]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/mailbear.go#L77-L83
+[4.9]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/mailbear.go#L77-L104
+[4.10]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/form_submission.go#L9-L16
+[4.11]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/handle_form.go#L28-L33
+[4.12.1]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/serve.go#L64-L65
+[4.12.2]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/ratelimiter.go#L19-L32
+[4.13]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L267-L273
+[4.14]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L8-L9
+[4.15]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L267-L271
+[4.18]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L14-L29
+[4.19]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/form_submission.go#L18-L45
