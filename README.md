@@ -40,7 +40,7 @@ Open source form backends that you can host yourself. These services usually hav
 | [formie] | 🤔 | 🤔 | 🤔 | ✅ Owner, team members <sup>[2.5][2.5]</sup> | ✅ <sup>[2.6][2.6]</sup> | ✅ <sup>[2.7][2.7]</sup> | ⛔ <sup>[2.8][2.8]</sup> | 🤔 | 🤔 | 🤔 | ✅ reCAPTCHA <sup>[2.12][2.12]</sup> | ✅ <sup>[2.13][2.13]</sup> | ✅ <sup>[2.14][2.14]</sup> | 🤔 | 🤔 | ✅ <sup>[2.17][2.17]</sup> | ✅ <sup>[2.18][2.18]</sup> | Sign in with GitHub or Google. <sup>[2.19][2.19]</sup> |
 | [MailBear] | ✅ ∞ (wildcard) <sup>[4.2][4.2]</sup> | ✅ ∞ <sup>[4.3][4.3]</sup> | 🤔 | ✅ Multiple <sup>[4.5][4.5]</sup> | ✅ <sup>[4.6][4.6]</sup> | ⛔ JSON response <sup>[4.7][4.7]</sup> | ✅ <sup>[4.8][4.8]</sup> | ⛔ <sup>[4.9][4.9]</sup> | ⛔ <sup>[4.10][4.10]</sup> | ✅ <sup>[4.11][4.11]</sup> | ✅ Rate limiting (5 requests/min per IP) <sup>[4.12.1][4.12.1], [4.12.2][4.12.2]</sup> | ✅ Grafana (metrics only) <sup>[4.13][4.13]</sup> | ✅ <sup>[4.14][4.14]</sup> | ✅ Prometheus, Grafana <sup>[4.15][4.15]</sup> | 🤔 | 🤔 | ✅ <sup>[4.18][4.18]</sup> | Email, subject and content are required. <sup>[4.19][4.19]</sup> |
 | [OpenformStack] |   🤔   |   🤔   |      🤔      |        🤔        |           🤔           |          ✅           |       🤔        |       ✅        |        🤔         |        🤔         |     ByeSpam     |       ✅       |          ✅          | Yes, unknown |    🤔     |         ⛔          |     ✅      | No documentation available. Sign in with Google required                                                                      |
-|        [sendm8] |   ∞   |  100  | 1,000 / month per form |       10       |           ✅           |          ✅           |       ✅        |       ⛔        | 5 MB / file, 10 MB / submission |        ✅         | Honeypot, rate limits, heuristics, Workers AI spam score, Cloudflare Turnstile |       ✅       |          ✅          | Discord, Slack, Telegram |    ✅     |         ⛔          |     ✅      | AGPL-3.0. Runs on Cloudflare Workers (free plan) or Docker. Limits shown are for the public instance at sendm8.com and are configurable when self-hosting. Also works without an account by posting to `/f/you@example.com` (lower monthly cap). |
+| [sendm8] | ✅ ∞ <sup>[6.2][6.2]</sup> | ✅ 100 forms and lists combined <sup>[6.3.1][6.3.1], [6.3.2][6.3.2]</sup> | ✅ 1,000/month per form <sup>[6.4][6.4]</sup> | ✅ 10 per account <sup>[6.5][6.5]</sup> | ✅ With form ID <sup>[6.6][6.6]</sup> | ✅ Same site or allowed domains <sup>[6.7][6.7]</sup> | ✅ <sup>[6.8][6.8]</sup> | ⛔ <sup>[6.9][6.9]</sup> | ✅ 5 files, 5 MB/file, 10 MB/submission, 250 MB/account <sup>[6.10][6.10]</sup> | ✅ 10 domains, subdomains included <sup>[6.11][6.11]</sup> | ✅ Honeypot, rate limits, IP blocklists, heuristics, Turnstile, phishing checks, Workers AI (Cloudflare only) <sup>[6.12.1][6.12.1], [6.12.2][6.12.2], [6.12.3][6.12.3]</sup> | ✅ Inbox, spam folder, CSV and JSON export <sup>[6.13][6.13]</sup> | ✅ Resend, daily digest <sup>[6.14][6.14]</sup> | ✅ Discord, Slack, Telegram <sup>[6.15][6.15]</sup> | ✅ Signed webhooks, retries <sup>[6.16][6.16]</sup> | ⛔ <sup>[6.17][6.17]</sup> | ✅ <sup>[6.18][6.18]</sup> | AGPL-3.0. Cloudflare Workers or Docker. Limits are configurable defaults. <sup>[6.19.1][6.19.1], [6.19.2][6.19.2]</sup> |
 
 
 ### Free
@@ -68,7 +68,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [Minuteform] | Free | ∞ | 1 | 100 / month | ⛔ | N/A | ✅ | ⛔ | ⛔ | ⛔ | ✅ | Honeypot, rate limits | ✅ | ⛔ | ntfy, Slack, Teams, Discord, Google Chat, WordPress | ✅ | ⛔ | ✅ | No email delivery: alerts go to a phone (ntfy), chat tools or a webhook. Free plan includes 1 alert target plus ntfy push and 30-day submission retention. Signed webhooks, CSV and JSON export, self-serve account deletion. Source (MIT): https://github.com/vedetile-code/minuteform |       |       |       |
 | [Netlify Forms] |            Core             |   🛠️   |   🛠️   | 100 / month |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ⛔      | 🛠️     |       |       |       |
 |      [Pageclip] |            Free             |   1   |   1   |    1000     |        🛠️        |           🛠️           |          ✅           |       🛠️        |       ⛔        |                 🛠️                 |        ✅         |                                                ⛔                                                 |       🛠️       |          🛠️          |                       🛠️                        |    ✅     |         🛠️          |     ✅      | 🛠️     |       |       |       |
-|        [sendm8] |             Free            |   ∞   |  100  | 1,000 / month per form |       10       |           ✅           |          ✅           |       ✅        |       ⛔        |  5 MB / file, 10 MB / submission  |        ✅         | Honeypot, rate limits, heuristics, Workers AI spam score, Cloudflare Turnstile |       ✅       |          ✅          | Discord, Slack, Telegram |    ✅     |         ⛔          |     ✅      | Open source (AGPL-3.0), no paid plan. 50 instant notification emails a day per account, then a daily digest; unlimited with your own Resend key. Signed webhooks. CSV and JSON export. Works without an account by posting to `/f/you@example.com` (lower monthly cap, email address visible in the HTML). |       |       |       |
+| [sendm8] | Free | ✅ ∞ <sup>[26.3][26.3]</sup> | ✅ 100 forms and lists combined <sup>[26.4.1][26.4.1], [26.4.2][26.4.2]</sup> | ✅ 1,000/month per form <sup>[26.5][26.5]</sup> | ✅ 10 per account <sup>[26.6][26.6]</sup> | ✅ With form ID <sup>[26.7][26.7]</sup> | ✅ Same site or allowed domains <sup>[26.8][26.8]</sup> | ✅ <sup>[26.9][26.9]</sup> | ⛔ <sup>[26.10][26.10]</sup> | ✅ 5 files, 5 MB/file, 10 MB/submission, 250 MB/account <sup>[26.11][26.11]</sup> | ✅ 10 domains, subdomains included <sup>[26.12][26.12]</sup> | ✅ Honeypot, rate limits, IP blocklists, heuristics, Turnstile, phishing checks, Workers AI <sup>[26.13.1][26.13.1], [26.13.2][26.13.2]</sup> | ✅ Inbox, spam folder, CSV and JSON export <sup>[26.14][26.14]</sup> | ✅ 50 instant emails/day per account, then daily digest, uncapped with own Resend key <sup>[26.15][26.15]</sup> | ✅ Discord, Slack, Telegram <sup>[26.16][26.16]</sup> | ✅ Signed webhooks, retries <sup>[26.17][26.17]</sup> | ⛔ <sup>[26.18][26.18]</sup> | ✅ <sup>[26.19][26.19]</sup> | No account required for 200 submissions/month per form. Email visible in HTML. <sup>[26.20][26.20]</sup> |       |       |       |
 |  [Static Forms] |            Base             |   🛠️   |   ∞   |      ∞      |        🛠️        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                             honeypot                                             |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |         [Tally] |            Free             |   🛠️   |   ∞   |      ∞      |        🛠️        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                            reCAPTCHA2                                            |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |     [Un-static] |            Free             |   🛠️   |   ∞   | 25 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -219,3 +219,47 @@ I appreciate the support!
 [4.15]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L267-L271
 [4.18]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/README.md?plain=1#L14-L29
 [4.19]: https://github.com/DenBeke/mailbear/blob/be4791a1512370b3f8a182183725dc7cc516e458/form_submission.go#L18-L45
+
+<!-- sendm8 official references -->
+[6.2]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/web/src/i18n/messages/en/settings.ts#L91-L96
+[6.3.1]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L65-L68
+[6.3.2]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L135-L143
+[6.4]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L75-L78
+[6.5]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L65-L68
+[6.6]: https://sendm8.com/docs/#basic-form
+[6.7]: https://sendm8.com/docs/#redirects
+[6.8]: https://sendm8.com/docs/#fields
+[6.9]: https://sendm8.com/llms.txt#:~:text=submissions%20always%20go%20to%20the%20form%27s%20owner
+[6.10]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L147-L155
+[6.11]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L27-L68
+[6.12.1]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L145-L151
+[6.12.2]: https://sendm8.com/docs/#spam
+[6.12.3]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/docs/self-hosting.md?plain=1#L79-L82
+[6.13]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L111-L116
+[6.14]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L111-L124
+[6.15]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L113
+[6.16]: https://sendm8.com/docs/#webhooks
+[6.17]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L79-L86
+[6.18]: https://sendm8.com/docs/#basic-form
+[6.19.1]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L119
+[6.19.2]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/docs/self-hosting.md?plain=1#L153-L164
+[26.3]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/web/src/i18n/messages/en/settings.ts#L91-L96
+[26.4.1]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L65-L68
+[26.4.2]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L135-L143
+[26.5]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L75-L78
+[26.6]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L65-L68
+[26.7]: https://sendm8.com/docs/#basic-form
+[26.8]: https://sendm8.com/docs/#redirects
+[26.9]: https://sendm8.com/docs/#fields
+[26.10]: https://sendm8.com/llms.txt#:~:text=submissions%20always%20go%20to%20the%20form%27s%20owner
+[26.11]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/packages/shared/src/limits.ts#L147-L155
+[26.12]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L27-L68
+[26.13.1]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L145-L151
+[26.13.2]: https://sendm8.com/docs/#spam
+[26.14]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L111-L116
+[26.15]: https://sendm8.com/docs/#byok
+[26.16]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/README.md?plain=1#L113
+[26.17]: https://sendm8.com/docs/#webhooks
+[26.18]: https://github.com/m8team/sendmate/blob/cb3bd2a50c9a4523f8d75ce27b9f6095a5fd058a/worker/src/routes/api/forms.ts#L79-L86
+[26.19]: https://sendm8.com/docs/#basic-form
+[26.20]: https://sendm8.com/docs/#zero-signup
