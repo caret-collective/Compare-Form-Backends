@@ -50,7 +50,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 |        Provider |            Plan             | Sites | Forms | Submissions | Email Addresses | Private Email Address | Custom Redirect Page | Direct replies | Auto Responder |         File Attachments          | Domain Whitelist |                                         Spam Protection                                          | Web Dashboard | Email Notifications |                  Integrations                  | Webhooks | Team Collaboration | Standalone | Notes |       |       |       |
 | --------------: | :-------------------------: | :---: | :---: | :---------: | :-------------: | :-------------------: | :------------------: | :------------: | :------------: | :-------------------------------: | :--------------: | :----------------------------------------------------------------------------------------------: | :-----------: | :-----------------: | :--------------------------------------------: | :------: | :----------------: | :--------: | ----- | :---: | :---: | :---: |
 | [99Inbound] | Free <sup>[7.2][7.2]</sup> | 🤔 | ✅ 2 <sup>[7.4][7.4]</sup> | ✅ 100/month per account <sup>[7.5][7.5]</sup> | 🤔 | ✅ <sup>[7.7][7.7]</sup> | 🤔 | 🤔 | ⛔ <sup>[7.10][7.10]</sup> | 🤔 | 🤔 | ✅ Honeypot (endpoints), automatic filtering (form builder) <sup>[7.13][7.13]</sup> | ✅ <sup>[7.14][7.14]</sup> | ✅ Basic <sup>[7.15][7.15]</sup> | ✅ Slack <sup>[7.16][7.16]</sup> | ⛔ <sup>[7.17][7.17]</sup> | 🤔 | ✅ <sup>[7.19][7.19]</sup> | 50% extra entries the first month over quota. <sup>[7.20][7.20]</sup> |       |       |       |
-|         [Basin] |            Free             |   1   |   1   | 50 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                     Zapier                     |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
+| [Basin] | Free <sup>[8.2][8.2]</sup> | ✅ ∞ (externally hosted) <sup>[8.3][8.3]</sup> | ✅ 1 <sup>[8.4][8.4]</sup> | ✅ 50/month <sup>[8.5][8.5]</sup> | ✅ Multiple (CC, BCC) <sup>[8.6][8.6]</sup> | ✅ <sup>[8.7][8.7]</sup> | ⛔ <sup>[8.8][8.8]</sup> | ✅ <sup>[8.9][8.9]</sup> | ⛔ <sup>[8.10][8.10]</sup> | ✅ 100 MB storage, virus scanning <sup>[8.11.1][8.11.1], [8.11.2][8.11.2]</sup> | ✅ <sup>[8.12][8.12]</sup> | ✅ Basic filtering, reCAPTCHA v2/v3, hCaptcha, Turnstile, Cloudflare WAF <sup>[8.13.1][8.13.1], [8.13.2][8.13.2]</sup> | ✅ <sup>[8.14][8.14]</sup> | ✅ Per submission, weekly summary <sup>[8.15][8.15]</sup> | ✅ Zapier <sup>[8.16][8.16]</sup> | ⛔ <sup>[8.17][8.17]</sup> | ⛔ <sup>[8.18][8.18]</sup> | ✅ <sup>[8.19][8.19]</sup> | 30-day retention. Spam does not count toward the quota. <sup>[8.20.1][8.20.1], [8.20.2][8.20.2]</sup> |       |       |       |
 |     [Form.taxi] |            Free             |   🛠️   |   3   | 40 / month  |        5        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |   [FormBackend] |            Free             |   🛠️   |   1   | 50 / month  |        🛠️        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |      [Formcake] |            Free             |   🛠️   |   2   | 10 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -296,3 +296,27 @@ I appreciate the support!
 [7.17]: https://www.99inbound.com/#pricing
 [7.19]: https://docs.99inbound.com/form-endpoints/installation/#about-form-endpoints
 [7.20]: https://docs.99inbound.com/concepts/limits/#first-time-overage-forgiveness
+
+<!-- Basin official references -->
+[8.2]: https://docs.usebasin.com/plan-comparison/#free-plan
+[8.3]: https://docs.usebasin.com/getting-started/how-basin-works/#basin-sites
+[8.4]: https://docs.usebasin.com/plan-comparison/#quick-comparison
+[8.5]: https://docs.usebasin.com/plan-comparison/#quick-comparison
+[8.6]: https://docs.usebasin.com/email-notifications/notifications/#enabling-notification-emails
+[8.7]: https://docs.usebasin.com/getting-started/quickstart/#step-3-connect-your-form
+[8.8]: https://docs.usebasin.com/plan-comparison/#advanced-features
+[8.9]: https://docs.usebasin.com/faq/#how-can-i-set-the-auto-reply-address-for-the-notification-mailer-to-the-email-address-from-the-submission
+[8.10]: https://docs.usebasin.com/plan-comparison/#email-notifications
+[8.11.1]: https://docs.usebasin.com/plan-comparison/#quick-comparison
+[8.11.2]: https://docs.usebasin.com/creating-forms/file-uploads/#virus-scanning-for-attachments
+[8.12]: https://docs.usebasin.com/plan-comparison/#spam-protection
+[8.13.1]: https://docs.usebasin.com/plan-comparison/#spam-protection
+[8.13.2]: https://usebasin.com/pricing#:~:text=Cloudflare%20WAF
+[8.14]: https://docs.usebasin.com/getting-started/how-basin-works/#key-concepts-to-understand
+[8.15]: https://docs.usebasin.com/plan-comparison/#email-notifications
+[8.16]: https://docs.usebasin.com/plan-comparison/#integrations
+[8.17]: https://docs.usebasin.com/plan-comparison/#integrations
+[8.18]: https://docs.usebasin.com/plan-comparison/#collaboration-management
+[8.19]: https://docs.usebasin.com/getting-started/how-basin-works/#basin-forms
+[8.20.1]: https://docs.usebasin.com/plan-comparison/#quick-comparison
+[8.20.2]: https://docs.usebasin.com/plan-comparison/#plan-features-comparison
