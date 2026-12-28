@@ -64,7 +64,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [FormSubmit] | Free <sup>[18.2][18.2]</sup> | 🤔 | ✅ ∞ <sup>[18.4][18.4]</sup> | ✅ ∞ <sup>[18.5][18.5]</sup> | ✅ Multiple via CC <sup>[18.6][18.6]</sup> | ✅ Optional random endpoint <sup>[18.7][18.7]</sup> | ✅ <sup>[18.8][18.8]</sup> | ✅ <sup>[18.9][18.9]</sup> | ✅ Requires reCAPTCHA, excludes AJAX <sup>[18.10][18.10]</sup> | ✅ 10 MB total per submission <sup>[18.11][18.11]</sup> | 🤔 | ✅ Automatic filtering, reCAPTCHA v2/v3, honeypot, phrase blocklist <sup>[18.13.1][18.13.1], [18.13.2][18.13.2]</sup> | 🤔 | ✅ 3 templates <sup>[18.15][18.15]</sup> | 🤔 | ✅ <sup>[18.17][18.17]</sup> | 🤔 | ✅ <sup>[18.19][18.19]</sup> | 30-day API archive, 5 requests/day. Uploaded files excluded. <sup>[18.20][18.20]</sup> |       |       |       |
 | [formX] | Trial <sup>[19.2][19.2]</sup> | ✅ Multiple <sup>[19.3][19.3]</sup> | ✅ ∞ <sup>[19.4][19.4]</sup> | 🤔 | ✅ ∞ <sup>[19.6][19.6]</sup> | 🤔 | ✅ <sup>[19.8][19.8]</sup> | 🤔 | ✅ <sup>[19.10][19.10]</sup> | ✅ Files, images (beta) <sup>[19.11][19.11]</sup> | ✅ <sup>[19.12][19.12]</sup> | ✅ Pattern recognition, Google reCAPTCHA, honeypots <sup>[19.13][19.13]</sup> | ✅ <sup>[19.14][19.14]</sup> | ✅ <sup>[19.15][19.15]</sup> | ✅ Slack, Zapier <sup>[19.16][19.16]</sup> | 🤔 | ✅ Multi-user access <sup>[19.18.1][19.18.1], [19.18.2][19.18.2]</sup> | ✅ <sup>[19.19][19.19]</sup> | Pricing mentions 100 free submissions and a 14-day trial. Terms say 30 days. <sup>[19.20.1][19.20.1], [19.20.2][19.20.2], [19.20.3][19.20.3]</sup> |       |       |       |
 |       [Heyform] |            Free             |   🛠️   |   ∞   | 20 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
-|       [Ikiform] |            Free             |   ∞   |   1   | 50 / month  |       10        |           ✅           |          ✅           |       ✅        |       ⛔        |                 ⛔                 |        ✅         |                   Honeypot, spam scoring, rate limits, Cloudflare Turnstile                    |       ✅       |          ✅          | Slack, Discord, Telegram, Google Sheets, Notion, Airtable, HubSpot, Attio, Pipedrive |    ✅     |         ✅          |     ✅      | Spam doesn't count toward the limit. 3 signed webhook endpoints. Submissions over the limit are held, up to 100 in a month, then rejected. File uploads need a paid plan. Data stored in Asia-Pacific. |       |       |       |
+| [Ikiform] | Free <sup>[31.2][31.2]</sup> | ✅ ∞ <sup>[31.3][31.3]</sup> | ✅ 1 <sup>[31.4][31.4]</sup> | ✅ 50/month per workspace <sup>[31.5.1][31.5.1], [31.5.2][31.5.2]</sup> | ✅ 10 per notification <sup>[31.6][31.6]</sup> | ✅ <sup>[31.7.1][31.7.1], [31.7.2][31.7.2]</sup> | ✅ <sup>[31.8][31.8]</sup> | ✅ via `_replyto` <sup>[31.9][31.9]</sup> | ⌛ Q1 2027 <sup>[31.10.1][31.10.1], [31.10.2][31.10.2]</sup> | ⛔ <sup>[31.11][31.11]</sup> | ✅ 20 domains per form, subdomains included <sup>[31.12.1][31.12.1], [31.12.2][31.12.2]</sup> | ✅ Honeypot, signed timestamps, spam scoring, rate limits, optional Cloudflare Turnstile <sup>[31.13.1][31.13.1], [31.13.2][31.13.2]</sup> | ✅ <sup>[31.14][31.14]</sup> | ✅ <sup>[31.15][31.15]</sup> | ✅ Slack, Discord, Telegram, Google Sheets, Notion, Airtable, HubSpot, Attio, Pipedrive, REST API, MCP <sup>[31.16.1][31.16.1], [31.16.2][31.16.2], [31.16.3][31.16.3]</sup> | ✅ 3 per workspace, HMAC-SHA256 <sup>[31.17.1][31.17.1], [31.17.2][31.17.2]</sup> | ✅ Owner, admin, member <sup>[31.18.1][31.18.1], [31.18.2][31.18.2]</sup> | ✅ <sup>[31.19][31.19]</sup> | Spam excluded. Submissions 51 to 100 held for 30 days pending upgrade. Further submissions rejected. Data stored in Asia-Pacific. <sup>[31.20.1][31.20.1], [31.20.2][31.20.2], [31.20.3][31.20.3]</sup> |       |       |       |
 | [KwesForms] | Free Forever <sup>[21.2][21.2]</sup> | 🤔 | ✅ 1 <sup>[21.4][21.4]</sup> | ✅ 100/month <sup>[21.5][21.5]</sup> | ✅ Multiple <sup>[21.6][21.6]</sup> | ✅ <sup>[21.7.1][21.7.1], [21.7.2][21.7.2]</sup> | ⛔ <sup>[21.8][21.8]</sup> | ✅ <sup>[21.9][21.9]</sup> | ✅ <sup>[21.10][21.10]</sup> | ⛔ <sup>[21.11][21.11]</sup> | 🤔 | ✅ Machine learning, honeypot, Cloudflare Turnstile, Google reCAPTCHA v2 and v3 <sup>[21.13.1][21.13.1], [21.13.2][21.13.2]</sup> | ✅ <sup>[21.14][21.14]</sup> | ✅ <sup>[21.15][21.15]</sup> | ⛔ Zapier, REST API <sup>[21.16.1][21.16.1], [21.16.2][21.16.2]</sup> | ⛔ <sup>[21.17][21.17]</sup> | 🤔 | ✅ <sup>[21.19][21.19]</sup> | Mandatory “powered by” link. <sup>[21.20][21.20]</sup> |       |       |       |
 | [Minuteform] | Free <sup>[22.2][22.2]</sup> | ✅ Multiple <sup>[22.3.1][22.3.1], [22.3.2][22.3.2]</sup> | ✅ 1 <sup>[22.4][22.4]</sup> | ✅ 100/month <sup>[22.5][22.5]</sup> | ⛔ <sup>[22.6][22.6]</sup> | N/A <sup>[22.7][22.7]</sup> | ✅ <sup>[22.8][22.8]</sup> | ⛔ <sup>[22.9][22.9]</sup> | ⛔ <sup>[22.10][22.10]</sup> | ⛔ <sup>[22.11][22.11]</sup> | ✅ <sup>[22.12.1][22.12.1], [22.12.2][22.12.2]</sup> | ✅ Honeypot, per-IP and per-form rate limits <sup>[22.13][22.13]</sup> | ✅ <sup>[22.14][22.14]</sup> | ⛔ <sup>[22.15][22.15]</sup> | ✅ ntfy, Slack, Microsoft Teams, Discord, Google Chat, WordPress, Zapier, Make, n8n, MCP <sup>[22.16][22.16]</sup> | ✅ HMAC-SHA256 <sup>[22.17.1][22.17.1], [22.17.2][22.17.2]</sup> | 🤔 | ✅ <sup>[22.19][22.19]</sup> | 1 alert target plus ntfy push, 30-day retention, CSV and JSON export. <sup>[22.20.1][22.20.1], [22.20.2][22.20.2]</sup> |       |       |       |
 | [Netlify Forms] | Free (credit-based) <sup>[23.2][23.2]</sup> | ✅ 500 projects/team <sup>[23.3][23.3]</sup> | ✅ ∞ <sup>[23.4][23.4]</sup> | ✅ ∞ <sup>[23.5][23.5]</sup> | 🤔 | ✅ <sup>[23.7.1][23.7.1], [23.7.2][23.7.2]</sup> | ✅ <sup>[23.8][23.8]</sup> | ✅ <sup>[23.9][23.9]</sup> | 🤔 | ✅ 8 MB/request, 1 file per field <sup>[23.11][23.11]</sup> | 🤔 | ✅ Akismet, honeypot, reCAPTCHA v2 <sup>[23.13.1][23.13.1], [23.13.2][23.13.2]</sup> | ✅ <sup>[23.14][23.14]</sup> | ✅ <sup>[23.15][23.15]</sup> | ✅ ChatGPT, Zapier, n8n <sup>[23.16.1][23.16.1], [23.16.2][23.16.2], [23.16.3][23.16.3]</sup> | ✅ HTTP POST <sup>[23.17][23.17]</sup> | ⛔ No additional member seats <sup>[23.18][23.18]</sup> | ⛔ Netlify deployment required <sup>[23.19][23.19]</sup> | Sites stop accepting submissions when the team exhausts its 300 monthly credits. <sup>[23.20.1][23.20.1], [23.20.2][23.20.2], [23.20.3][23.20.3]</sup> |       |       |       |
@@ -593,6 +593,38 @@ I appreciate the support!
 [19.20.1]: https://formx.stream/pricing.html#:~:text=100%20form%20submissions
 [19.20.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
 [19.20.3]: https://formx.stream/terms.html#:~:text=free%20trial%20for%2030%20days
+
+<!-- Ikiform official references -->
+[31.2]: https://ikiform.com/pricing#plans
+[31.3]: https://ikiform.com/docs/api#:~:text=Empty%20allows%20any%20site
+[31.4]: https://ikiform.com/pricing#compare
+[31.5.1]: https://ikiform.com/pricing#compare
+[31.5.2]: https://ikiform.com/docs/limits#monthly-usage
+[31.6]: https://ikiform.com/docs/limits#notifications
+[31.7.1]: https://ikiform.com/docs/html#basic-form
+[31.7.2]: https://ikiform.com/docs/api#dashboard-only
+[31.8]: https://ikiform.com/docs/html#after-submit
+[31.9]: https://ikiform.com/docs/html#reserved-fields
+[31.10.1]: https://ikiform.com/roadmap#autoreply
+[31.10.2]: https://ikiform.com/for/agencies#:~:text=doesn%E2%80%99t%20send%20a%20confirmation
+[31.11]: https://ikiform.com/docs/limits#submissions
+[31.12.1]: https://ikiform.com/docs/limits#form-definitions
+[31.12.2]: https://ikiform.com/docs/spam#allowed-domains
+[31.13.1]: https://ikiform.com/docs/spam#:~:text=a%20signed%20render%20timestamp
+[31.13.2]: https://ikiform.com/docs/spam#human-check
+[31.14]: https://ikiform.com/docs/how-it-works#after-store
+[31.15]: https://ikiform.com/docs/limits#notifications
+[31.16.1]: https://ikiform.com/docs/integrations#apps
+[31.16.2]: https://ikiform.com/pricing#compare
+[31.16.3]: https://ikiform.com/docs/mcp
+[31.17.1]: https://ikiform.com/docs/limits#webhooks
+[31.17.2]: https://ikiform.com/pricing#compare
+[31.18.1]: https://ikiform.com/docs/guides/clients#roles
+[31.18.2]: https://ikiform.com/pricing#compare
+[31.19]: https://ikiform.com/docs/html#basic-form
+[31.20.1]: https://ikiform.com/docs/limits#monthly-usage
+[31.20.2]: https://ikiform.com/pricing#pricing-faq-over-the-limit
+[31.20.3]: https://ikiform.com/security#hosting
 
 <!-- KwesForms official references -->
 [21.2]: https://kwesforms.com/pricing#:~:text=Free%20Forever
