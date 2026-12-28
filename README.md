@@ -70,7 +70,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [Pageclip] | Free <sup>[24.2][24.2]</sup> | ✅ 1 <sup>[24.3][24.3]</sup> | ✅ 1 <sup>[24.4][24.4]</sup> | ✅ 1,000/month <sup>[24.5][24.5]</sup> | 🤔 | ✅ <sup>[24.7.1][24.7.1], [24.7.2][24.7.2]</sup> | 🤔 | ✅ <sup>[24.9][24.9]</sup> | 🤔 | ⛔ <sup>[24.11][24.11]</sup> | ✅ <sup>[24.12][24.12]</sup> | 🤔 | ✅ <sup>[24.14][24.14]</sup> | ✅ <sup>[24.15][24.15]</sup> | ✅ Slack, REST API <sup>[24.16.1][24.16.1], [24.16.2][24.16.2]</sup> | ✅ HTTP POST, verification token <sup>[24.17][24.17]</sup> | ⛔ Shared accounts require custom pricing <sup>[24.18][24.18]</sup> | ✅ <sup>[24.19][24.19]</sup> | CSV and JSON export, submission archiving. <sup>[24.20.1][24.20.1], [24.20.2][24.20.2]</sup> |       |       |       |
 | [sendm8] | Free | ✅ ∞ <sup>[26.3][26.3]</sup> | ✅ 100 forms and lists combined <sup>[26.4.1][26.4.1], [26.4.2][26.4.2]</sup> | ✅ 1,000/month per form <sup>[26.5][26.5]</sup> | ✅ 10 per account <sup>[26.6][26.6]</sup> | ✅ With form ID <sup>[26.7][26.7]</sup> | ✅ Same site or allowed domains <sup>[26.8][26.8]</sup> | ✅ <sup>[26.9][26.9]</sup> | ⛔ <sup>[26.10][26.10]</sup> | ✅ 5 files, 5 MB/file, 10 MB/submission, 250 MB/account <sup>[26.11][26.11]</sup> | ✅ 10 domains, subdomains included <sup>[26.12][26.12]</sup> | ✅ Honeypot, rate limits, IP blocklists, heuristics, Turnstile, phishing checks, Workers AI <sup>[26.13.1][26.13.1], [26.13.2][26.13.2]</sup> | ✅ Inbox, spam folder, CSV and JSON export <sup>[26.14][26.14]</sup> | ✅ 50 instant emails/day per account, then daily digest, uncapped with own Resend key <sup>[26.15][26.15]</sup> | ✅ Discord, Slack, Telegram <sup>[26.16][26.16]</sup> | ✅ Signed webhooks, retries <sup>[26.17][26.17]</sup> | ⛔ <sup>[26.18][26.18]</sup> | ✅ <sup>[26.19][26.19]</sup> | No account required for 200 submissions/month per form. Email visible in HTML. <sup>[26.20][26.20]</sup> |       |       |       |
 | [Static Forms] | Free <sup>[27.2][27.2]</sup> | 🤔 | ✅ 1 <sup>[27.4][27.4]</sup> | ✅ 250 every 30 days <sup>[27.5][27.5]</sup> | ✅ 1 <sup>[27.6][27.6]</sup> | ✅ <sup>[27.7.1][27.7.1], [27.7.2][27.7.2]</sup> | ✅ <sup>[27.8][27.8]</sup> | ✅ <sup>[27.9][27.9]</sup> | ⛔ <sup>[27.10][27.10]</sup> | ⛔ <sup>[27.11][27.11]</sup> | ⛔ <sup>[27.12][27.12]</sup> | ✅ AI or reputation filtering, honeypot, reCAPTCHA v2 <sup>[27.13.1][27.13.1], [27.13.2][27.13.2], [27.13.3][27.13.3]</sup> | ✅ <sup>[27.14][27.14]</sup> | ✅ <sup>[27.15][27.15]</sup> | ⛔ <sup>[27.16.1][27.16.1], [27.16.2][27.16.2]</sup> | ⛔ <sup>[27.17][27.17]</sup> | ⛔ <sup>[27.18][27.18]</sup> | ✅ <sup>[27.19][27.19]</sup> | 1 year of storage, 30 days visible in the inbox. Up to 100 extra submissions held without email delivery. <sup>[27.20.1][27.20.1], [27.20.2][27.20.2], [27.20.3][27.20.3]</sup> |       |       |       |
-|         [Tally] |            Free             |   🛠️   |   ∞   |      ∞      |        🛠️        |           🛠️           |          ✅           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                            reCAPTCHA2                                            |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
+| [Tally] | Free <sup>[28.2][28.2]</sup> | 🤔 | ✅ ∞ <sup>[28.4][28.4]</sup> | ✅ ∞ <sup>[28.5][28.5]</sup> | ✅ 1 (form creator) <sup>[28.6.1][28.6.1], [28.6.2][28.6.2]</sup> | 🤔 | ✅ <sup>[28.8][28.8]</sup> | ⛔ Reply-To requires Pro <sup>[28.9.1][28.9.1], [28.9.2][28.9.2]</sup> | ⛔ <sup>[28.10][28.10]</sup> | ✅ 10 MB/file <sup>[28.11][28.11]</sup> | 🤔 | ✅ reCAPTCHA v2, duplicate prevention by IP, respondent ID or form field <sup>[28.13.1][28.13.1], [28.13.2][28.13.2]</sup> | ✅ <sup>[28.14][28.14]</sup> | ✅ <sup>[28.15][28.15]</sup> | ✅ Google Sheets, Notion, Coda, Airtable, Slack, Discord, Linear, Attio, Zapier, Make, n8n, API, MCP <sup>[28.16.1][28.16.1], [28.16.2][28.16.2]</sup> | ✅ ∞ endpoints, optional signing <sup>[28.17.1][28.17.1], [28.17.2][28.17.2]</sup> | ⛔ <sup>[28.18.1][28.18.1], [28.18.2][28.18.2]</sup> | ✅ <sup>[28.19][28.19]</sup> | Fair use applies. Sustained usage of 50,000 submissions/month may require a custom plan. <sup>[28.20.1][28.20.1], [28.20.2][28.20.2]</sup> |       |       |       |
 |     [Un-static] |            Free             |   🛠️   |   ∞   | 25 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 
 
@@ -706,3 +706,28 @@ I appreciate the support!
 [27.20.1]: https://www.staticforms.dev/pricing#:~:text=1%20year%20of%20submission%20storage
 [27.20.2]: https://www.staticforms.dev/pricing#:~:text=Past%20the%20quota
 [27.20.3]: https://www.staticforms.dev/pricing#:~:text=nothing%20is%20emailed%20or%20forwarded
+
+<!-- Tally official references -->
+[28.2]: https://tally.so/pricing#:~:text=unlimited%20forms%20and%20submissions
+[28.4]: https://tally.so/pricing#:~:text=Unlimited%20forms
+[28.5]: https://tally.so/pricing#:~:text=Unlimited%20submissions
+[28.6.1]: https://tally.so/help/self-email-notifications#:~:text=the%20one%20of%20the%20form%20creator
+[28.6.2]: https://tally.so/help/self-email-notifications#:~:text=upgrade%20to%20Tally%20Pro%20to%20customise%20any%20email%20fields
+[28.8]: https://tally.so/pricing#:~:text=Redirect%20on%20completion
+[28.9.1]: https://tally.so/help/self-email-notifications#:~:text=This%20field%20will%20be%20empty%20by%20default
+[28.9.2]: https://tally.so/help/self-email-notifications#:~:text=upgrade%20to%20Tally%20Pro%20to%20customise%20any%20email%20fields
+[28.10]: https://tally.so/help/respondent-email-notifications#:~:text=a%20Tally%20Pro%20feature
+[28.11]: https://tally.so/help/file-uploads#:~:text=individual%20files%20up%20to%2010%20MB
+[28.13.1]: https://tally.so/help/recaptcha#:~:text=available%20for%20free%20to%20all%20Tally%20users
+[28.13.2]: https://tally.so/help/prevent-duplicate-submissions#:~:text=IP%20address%2C%20email%2C%20Respondent%20ID
+[28.14]: https://tally.so/help/self-email-notifications#:~:text=checking%20your%20dashboard
+[28.15]: https://tally.so/pricing#:~:text=Self%20email%20notifications
+[28.16.1]: https://tally.so/help/integrations
+[28.16.2]: https://tally.so/pricing#:~:text=Google%20Sheets%20integration
+[28.17.1]: https://tally.so/help/webhooks#:~:text=unlimited%20webhook%20URLs
+[28.17.2]: https://tally.so/help/webhooks#:~:text=using%20a%20signing%20secret
+[28.18.1]: https://tally.so/pricing#:~:text=Invite%20unlimited%20team%20members
+[28.18.2]: https://tally.so/help#:~:text=Team%20collaboration
+[28.19]: https://tally.so/help/embed-your-form#:~:text=embed%20a%20Tally%20form%20on%20any%20webpage
+[28.20.1]: https://tally.so/help/fair-use-policy#:~:text=Examples%20of%20Extensive%20Usage
+[28.20.2]: https://tally.so/help/fair-use-policy#:~:text=3-4%20months%20in%20a%20row
