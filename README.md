@@ -62,6 +62,7 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [Formspark] | Free <sup>[16.2][16.2]</sup> | ✅ Multiple <sup>[16.3][16.3]</sup> | ✅ 10 <sup>[16.4][16.4]</sup> | ✅ 250 total, no expiry <sup>[16.5.1][16.5.1], [16.5.2][16.5.2]</sup> | ✅ Team members, verified guests <sup>[16.6][16.6]</sup> | ✅ <sup>[16.7][16.7]</sup> | ✅ <sup>[16.8][16.8]</sup> | ✅ <sup>[16.9][16.9]</sup> | ⛔ <sup>[16.10][16.10]</sup> | ⛔ External file URLs only <sup>[16.11][16.11]</sup> | ✅ Domains, subdomains <sup>[16.12][16.12]</sup> | ✅ Botpoison Classify, Botpoison, Turnstile, hCaptcha, reCAPTCHA v2, custom spam words, customizable honeypot <sup>[16.13.1][16.13.1], [16.13.2][16.13.2], [16.13.3][16.13.3]</sup> | ✅ Analytics, CSV and JSON export <sup>[16.14][16.14]</sup> | ✅ Custom templates, optional threading <sup>[16.15.1][16.15.1], [16.15.2][16.15.2]</sup> | ✅ Slack, Zapier, Make via webhook <sup>[16.16.1][16.16.1], [16.16.2][16.16.2]</sup> | ✅ JSON POST, optional signing, retries <sup>[16.17.1][16.17.1], [16.17.2][16.17.2], [16.17.3][16.17.3]</sup> | ✅ 5 members <sup>[16.18][16.18]</sup> | ✅ <sup>[16.19][16.19]</sup> | Spam doesn’t count. Only the first workspace gets free submissions. <sup>[16.20.1][16.20.1], [16.20.2][16.20.2]</sup> |       |       |       |
 | [Formspree] | Free <sup>[17.2][17.2]</sup> | ✅ ∞ <sup>[17.3.1][17.3.1], [17.3.2][17.3.2]</sup> | ✅ ∞ <sup>[17.4][17.4]</sup> | ✅ 50/month per account <sup>[17.5][17.5]</sup> | ✅ 2 linked, 1 per form <sup>[17.6.1][17.6.1], [17.6.2][17.6.2]</sup> | ✅ <sup>[17.7][17.7]</sup> | ⛔ <sup>[17.8][17.8]</sup> | ✅ <sup>[17.9][17.9]</sup> | ⛔ <sup>[17.10][17.10]</sup> | ⛔ <sup>[17.11][17.11]</sup> | ✅ 1 domain per project, subdomains included <sup>[17.12][17.12]</sup> | ✅ Formshield, reCAPTCHA, custom reCAPTCHA key, honeypot, rate limiting (20 posts/min per form) <sup>[17.13.1][17.13.1], [17.13.2][17.13.2], [17.13.3][17.13.3], [17.13.4][17.13.4]</sup> | ✅ 30-day history <sup>[17.14][17.14]</sup> | ✅ <sup>[17.15][17.15]</sup> | ✅ Discord, Slack, Telegram, WhatsApp <sup>[17.16][17.16]</sup> | ⛔ <sup>[17.17][17.17]</sup> | ⛔ 1 seat <sup>[17.18][17.18]</sup> | ✅ <sup>[17.19][17.19]</sup> | Excess submissions can be reprocessed when quota is available. <sup>[17.20][17.20]</sup> |       |       |       |
 | [FormSubmit] | Free <sup>[18.2][18.2]</sup> | 🤔 | ✅ ∞ <sup>[18.4][18.4]</sup> | ✅ ∞ <sup>[18.5][18.5]</sup> | ✅ Multiple via CC <sup>[18.6][18.6]</sup> | ✅ Optional random endpoint <sup>[18.7][18.7]</sup> | ✅ <sup>[18.8][18.8]</sup> | ✅ <sup>[18.9][18.9]</sup> | ✅ Requires reCAPTCHA, excludes AJAX <sup>[18.10][18.10]</sup> | ✅ 10 MB total per submission <sup>[18.11][18.11]</sup> | 🤔 | ✅ Automatic filtering, reCAPTCHA v2/v3, honeypot, phrase blocklist <sup>[18.13.1][18.13.1], [18.13.2][18.13.2]</sup> | 🤔 | ✅ 3 templates <sup>[18.15][18.15]</sup> | 🤔 | ✅ <sup>[18.17][18.17]</sup> | 🤔 | ✅ <sup>[18.19][18.19]</sup> | 30-day API archive, 5 requests/day. Uploaded files excluded. <sup>[18.20][18.20]</sup> |       |       |       |
+| [FormVoxo] | Free <sup>[32.2][32.2]</sup> | ✅ ∞ <sup>[32.3][32.3]</sup> | ✅ ∞ <sup>[32.4][32.4]</sup> | ✅ 50/month <sup>[32.5][32.5]</sup> | ✅ Up to 5 addresses per form <sup>[32.6][32.6]</sup> | ✅ <sup>[32.7.1][32.7.1], [32.7.2][32.7.2]</sup> | ⛔ <sup>[32.8][32.8]</sup> | ✅ <sup>[32.9][32.9]</sup> | ⛔ <sup>[32.10][32.10]</sup> | ⛔ <sup>[32.11][32.11]</sup> | ⛔ <sup>[32.12][32.12]</sup> | ✅ Honeypot, per-IP rate limiting <sup>[32.13][32.13]</sup> | ✅ <sup>[32.14][32.14]</sup> | ✅ <sup>[32.15][32.15]</sup> | 🤔 | ⛔ <sup>[32.17][32.17]</sup> | ⛔ <sup>[32.18][32.18]</sup> | ✅ <sup>[32.19][32.19]</sup> | HTML POST and AJAX/JSON support. <sup>[32.20.1][32.20.1], [32.20.2][32.20.2]</sup> |       |       |       |
 | [formX] | Trial <sup>[19.2][19.2]</sup> | ✅ Multiple <sup>[19.3][19.3]</sup> | ✅ ∞ <sup>[19.4][19.4]</sup> | 🤔 | ✅ ∞ <sup>[19.6][19.6]</sup> | 🤔 | ✅ <sup>[19.8][19.8]</sup> | 🤔 | ✅ <sup>[19.10][19.10]</sup> | ✅ Files, images (beta) <sup>[19.11][19.11]</sup> | ✅ <sup>[19.12][19.12]</sup> | ✅ Pattern recognition, Google reCAPTCHA, honeypots <sup>[19.13][19.13]</sup> | ✅ <sup>[19.14][19.14]</sup> | ✅ <sup>[19.15][19.15]</sup> | ✅ Slack, Zapier <sup>[19.16][19.16]</sup> | 🤔 | ✅ Multi-user access <sup>[19.18.1][19.18.1], [19.18.2][19.18.2]</sup> | ✅ <sup>[19.19][19.19]</sup> | Pricing mentions 100 free submissions and a 14-day trial. Terms say 30 days. <sup>[19.20.1][19.20.1], [19.20.2][19.20.2], [19.20.3][19.20.3]</sup> |       |       |       |
 |       [Heyform] |            Free             |   🛠️   |   ∞   | 20 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 | [Ikiform] | Free <sup>[31.2][31.2]</sup> | ✅ ∞ <sup>[31.3][31.3]</sup> | ✅ 1 <sup>[31.4][31.4]</sup> | ✅ 50/month per workspace <sup>[31.5.1][31.5.1], [31.5.2][31.5.2]</sup> | ✅ 10 per notification <sup>[31.6][31.6]</sup> | ✅ <sup>[31.7.1][31.7.1], [31.7.2][31.7.2]</sup> | ✅ <sup>[31.8][31.8]</sup> | ✅ via `_replyto` <sup>[31.9][31.9]</sup> | ⌛ Q1 2027 <sup>[31.10.1][31.10.1], [31.10.2][31.10.2]</sup> | ⛔ <sup>[31.11][31.11]</sup> | ✅ 20 domains per form, subdomains included <sup>[31.12.1][31.12.1], [31.12.2][31.12.2]</sup> | ✅ Honeypot, signed timestamps, spam scoring, rate limits, optional Cloudflare Turnstile <sup>[31.13.1][31.13.1], [31.13.2][31.13.2]</sup> | ✅ <sup>[31.14][31.14]</sup> | ✅ <sup>[31.15][31.15]</sup> | ✅ Slack, Discord, Telegram, Google Sheets, Notion, Airtable, HubSpot, Attio, Pipedrive, REST API, MCP <sup>[31.16.1][31.16.1], [31.16.2][31.16.2], [31.16.3][31.16.3]</sup> | ✅ 3 per workspace, HMAC-SHA256 <sup>[31.17.1][31.17.1], [31.17.2][31.17.2]</sup> | ✅ Owner, admin, member <sup>[31.18.1][31.18.1], [31.18.2][31.18.2]</sup> | ✅ <sup>[31.19][31.19]</sup> | Spam excluded. Submissions 51 to 100 held for 30 days pending upgrade. Further submissions rejected. Data stored in Asia-Pacific. <sup>[31.20.1][31.20.1], [31.20.2][31.20.2], [31.20.3][31.20.3]</sup> |       |       |       |
@@ -151,6 +152,7 @@ I appreciate the support!
 [Formspark]: https://www.formspark.io/
 [Formspree]: https://formspree.io/
 [FormSubmit]: https://formsubmit.co/
+[FormVoxo]: https://www.formvoxo.com/
 [formX]: https://formx.stream/
 [Heyform]: https://heyform.net/
 [Ikiform]: https://ikiform.com/
@@ -573,6 +575,28 @@ I appreciate the support!
 [18.17]: https://formsubmit.co/documentation#:~:text=_webhook
 [18.19]: https://formsubmit.co/#:~:text=No%20PHP
 [18.20]: https://formsubmit.co/documentation#:~:text=Access%20to%20submissions%20archive
+
+<!-- FormVoxo official references -->
+[32.2]: https://www.formvoxo.com/pricing#plan-free
+[32.3]: https://www.formvoxo.com/docs#domain
+[32.4]: https://www.formvoxo.com/docs#quickstart
+[32.5]: https://www.formvoxo.com/docs#quickstart
+[32.6]: https://www.formvoxo.com/docs#notifications
+[32.7.1]: https://www.formvoxo.com/docs#embed
+[32.7.2]: https://www.formvoxo.com/docs#notifications
+[32.8]: https://www.formvoxo.com/docs#redirects
+[32.9]: https://www.formvoxo.com/features#:~:text=Reply%20to%20that%20email%20to%20answer%20the%20visitor%20directly
+[32.10]: https://www.formvoxo.com/pricing#:~:text=Auto-responder%20email
+[32.11]: https://www.formvoxo.com/pricing#:~:text=File%20uploads
+[32.12]: https://www.formvoxo.com/docs#domain
+[32.13]: https://www.formvoxo.com/docs#spam
+[32.14]: https://www.formvoxo.com/docs#quickstart
+[32.15]: https://www.formvoxo.com/docs#notifications
+[32.17]: https://www.formvoxo.com/pricing#:~:text=Webhooks
+[32.18]: https://www.formvoxo.com/pricing#:~:text=Team%20members
+[32.19]: https://www.formvoxo.com/integrations#:~:text=If%20it%20can%20POST%20HTTP
+[32.20.1]: https://www.formvoxo.com/docs#embed
+[32.20.2]: https://www.formvoxo.com/docs#ajax
 
 <!-- formX official references -->
 [19.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
