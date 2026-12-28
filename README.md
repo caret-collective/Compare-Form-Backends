@@ -56,12 +56,12 @@ Free plans from popular font backend providers. Trial plans are also included in
 | [Formcake] | Free <sup>[11.2][11.2]</sup> | ✅ ∞ <sup>[11.3][11.3]</sup> | ✅ 2 <sup>[11.4][11.4]</sup> | ✅ 10/month <sup>[11.5][11.5]</sup> | ⛔ 0 <sup>[11.6.1][11.6.1], [11.6.2][11.6.2]</sup> | ✅ <sup>[11.7][11.7]</sup> | ✅ HTML forms only <sup>[11.8][11.8]</sup> | ⛔ <sup>[11.9.1][11.9.1], [11.9.2][11.9.2]</sup> | ⛔ <sup>[11.10.1][11.10.1], [11.10.2][11.10.2]</sup> | ⛔ <sup>[11.11][11.11]</sup> | ✅ Domains, subdomains <sup>[11.12][11.12]</sup> | ✅ Honeypot <sup>[11.13.1][11.13.1], [11.13.2][11.13.2]</sup> | ✅ Submission filtering <sup>[11.14][11.14]</sup> | ⛔ <sup>[11.15.1][11.15.1], [11.15.2][11.15.2]</sup> | ⛔ <sup>[11.16.1][11.16.1], [11.16.2][11.16.2]</sup> | ⛔ <sup>[11.17.1][11.17.1], [11.17.2][11.17.2]</sup> | 🤔 | ✅ <sup>[11.19][11.19]</sup> | 90-day retention. Spam does not count toward the quota. <sup>[11.20.1][11.20.1], [11.20.2][11.20.2]</sup> |       |       |       |
 | [Formcarry] | Baby <sup>[12.2][12.2]</sup> | 🤔 | ✅ 1 <sup>[12.4][12.4]</sup> | ✅ 50/month, including spam <sup>[12.5.1][12.5.1], [12.5.2][12.5.2]</sup> | 🤔 | ✅ <sup>[12.7][12.7]</sup> | ⛔ <sup>[12.8][12.8]</sup> | ✅ <sup>[12.9][12.9]</sup> | ⛔ <sup>[12.10][12.10]</sup> | ⛔ <sup>[12.11][12.11]</sup> | 🤔 | ✅ Automatic filtering, honeypot, Google reCAPTCHA, rate limiting (1 submission/15s per form per IP) <sup>[12.13.1][12.13.1], [12.13.2][12.13.2]</sup> | ✅ Spam filtering <sup>[12.14][12.14]</sup> | ✅ <sup>[12.15][12.15]</sup> | ✅ Claude, ChatGPT, Cursor (MCP only) <sup>[12.16.1][12.16.1], [12.16.2][12.16.2]</sup> | 🤔 | 🤔 | ✅ <sup>[12.19][12.19]</sup> | Up to 1,900 excess submissions held until next month or an upgrade. <sup>[12.20][12.20]</sup> |       |       |       |
 | [Formgong] | Free <sup>[13.2][13.2]</sup> | 🤔 | ✅ ∞ <sup>[13.4][13.4]</sup> | ✅ 250/month <sup>[13.5][13.5]</sup> | ✅ 3 per form <sup>[13.6][13.6]</sup> | ✅ <sup>[13.7][13.7]</sup> | ✅ <sup>[13.8][13.8]</sup> | ✅ <sup>[13.9][13.9]</sup> | ⛔ <sup>[13.10][13.10]</sup> | ✅ 3 files, 1 GiB storage. 100 MB/file with files.js, 5 MB/file and 10 MB total without it. <sup>[13.11][13.11]</sup> | ✅ <sup>[13.12][13.12]</sup> | ✅ Honeypot, Turnstile, burst detection, fill-time checks, proof of work, location, disposable email, alphabet and repeat filters <sup>[13.13][13.13]</sup> | ✅ Inbox, analytics, CSV export <sup>[13.14.1][13.14.1], [13.14.2][13.14.2]</sup> | ✅ <sup>[13.15][13.15]</sup> | ✅ Telegram, Slack, Discord, Make, n8n, Zapier, KeyCRM, Google Sheets, Notion, Mailchimp, Klaviyo, Brevo, MailerLite, Kit <sup>[13.16.1][13.16.1], [13.16.2][13.16.2], [13.16.3][13.16.3], [13.16.4][13.16.4]</sup> | ✅ 3 per form, signed JSON, 5 retries <sup>[13.17][13.17]</sup> | ⛔ <sup>[13.18][13.18]</sup> | ✅ <sup>[13.19][13.19]</sup> | EU storage. 30-day retention or deletion after delivery without uploads. <sup>[13.20.1][13.20.1], [13.20.2][13.20.2]</sup> |       |       |       |
-| [FormKeep] | Free <sup>[14.2][14.2]</sup> | ✅ ∞ <sup>[14.3][14.3]</sup> | ✅ ∞ <sup>[14.4][14.4]</sup> | ✅ 100/month per account <sup>[14.5.1][14.5.1], [14.5.2][14.5.2]</sup> | ✅ ∞ <sup>[14.6][14.6]</sup> | ✅ <sup>[14.7][14.7]</sup> | ⛔ <sup>[14.8][14.8]</sup> | 🤔 | ⛔ <sup>[14.10][14.10]</sup> | ✅ 10 MB/file, 100 MB storage <sup>[14.11.1][14.11.1], [14.11.2][14.11.2]</sup> | 🤔 | ✅ Turnstile, hCaptcha, reCAPTCHA v2/v3, honeypot <sup>[14.13][14.13]</sup> | ✅ Inbox, CSV export <sup>[14.14][14.14]</sup> | ✅ Instant, custom templates <sup>[14.15][14.15]</sup> | ✅ Claude, ChatGPT, Cursor (MCP) <sup>[14.16][14.16]</sup> | ⛔ <sup>[14.17][14.17]</sup> | ⛔ 1 seat <sup>[14.18][14.18]</sup> | ✅ <sup>[14.19][14.19]</sup> | 30-day history. Spam doesn’t count. Viewing excess submissions requires an upgrade. <sup>[14.20.1][14.20.1], [14.20.2][14.20.2]</sup> |       |       |       |
-| [Formspark] | Free <sup>[15.2][15.2]</sup> | ✅ Multiple <sup>[15.3][15.3]</sup> | ✅ 10 <sup>[15.4][15.4]</sup> | ✅ 250 total, no expiry <sup>[15.5.1][15.5.1], [15.5.2][15.5.2]</sup> | ✅ Team members, verified guests <sup>[15.6][15.6]</sup> | ✅ <sup>[15.7][15.7]</sup> | ✅ <sup>[15.8][15.8]</sup> | ✅ <sup>[15.9][15.9]</sup> | ⛔ <sup>[15.10][15.10]</sup> | ⛔ External file URLs only <sup>[15.11][15.11]</sup> | ✅ Domains, subdomains <sup>[15.12][15.12]</sup> | ✅ Botpoison Classify, Botpoison, Turnstile, hCaptcha, reCAPTCHA v2, custom spam words, customizable honeypot <sup>[15.13.1][15.13.1], [15.13.2][15.13.2], [15.13.3][15.13.3]</sup> | ✅ Analytics, CSV and JSON export <sup>[15.14][15.14]</sup> | ✅ Custom templates, optional threading <sup>[15.15.1][15.15.1], [15.15.2][15.15.2]</sup> | ✅ Slack, Zapier, Make via webhook <sup>[15.16.1][15.16.1], [15.16.2][15.16.2]</sup> | ✅ JSON POST, optional signing, retries <sup>[15.17.1][15.17.1], [15.17.2][15.17.2], [15.17.3][15.17.3]</sup> | ✅ 5 members <sup>[15.18][15.18]</sup> | ✅ <sup>[15.19][15.19]</sup> | Spam doesn’t count. Only the first workspace gets free submissions. <sup>[15.20.1][15.20.1], [15.20.2][15.20.2]</sup> |       |       |       |
-| [Formspree] | Free <sup>[16.2][16.2]</sup> | ✅ ∞ <sup>[16.3.1][16.3.1], [16.3.2][16.3.2]</sup> | ✅ ∞ <sup>[16.4][16.4]</sup> | ✅ 50/month per account <sup>[16.5][16.5]</sup> | ✅ 2 linked, 1 per form <sup>[16.6.1][16.6.1], [16.6.2][16.6.2]</sup> | ✅ <sup>[16.7][16.7]</sup> | ⛔ <sup>[16.8][16.8]</sup> | ✅ <sup>[16.9][16.9]</sup> | ⛔ <sup>[16.10][16.10]</sup> | ⛔ <sup>[16.11][16.11]</sup> | ✅ 1 domain per project, subdomains included <sup>[16.12][16.12]</sup> | ✅ Formshield, reCAPTCHA, custom reCAPTCHA key, honeypot, rate limiting (20 posts/min per form) <sup>[16.13.1][16.13.1], [16.13.2][16.13.2], [16.13.3][16.13.3], [16.13.4][16.13.4]</sup> | ✅ 30-day history <sup>[16.14][16.14]</sup> | ✅ <sup>[16.15][16.15]</sup> | ✅ Discord, Slack, Telegram, WhatsApp <sup>[16.16][16.16]</sup> | ⛔ <sup>[16.17][16.17]</sup> | ⛔ 1 seat <sup>[16.18][16.18]</sup> | ✅ <sup>[16.19][16.19]</sup> | Excess submissions can be reprocessed when quota is available. <sup>[16.20][16.20]</sup> |       |       |       |
-| [FormSubmit] | Free <sup>[17.2][17.2]</sup> | 🤔 | ✅ ∞ <sup>[17.4][17.4]</sup> | ✅ ∞ <sup>[17.5][17.5]</sup> | ✅ Multiple via CC <sup>[17.6][17.6]</sup> | ✅ Optional random endpoint <sup>[17.7][17.7]</sup> | ✅ <sup>[17.8][17.8]</sup> | ✅ <sup>[17.9][17.9]</sup> | ✅ Requires reCAPTCHA, excludes AJAX <sup>[17.10][17.10]</sup> | ✅ 10 MB total per submission <sup>[17.11][17.11]</sup> | 🤔 | ✅ Automatic filtering, reCAPTCHA v2/v3, honeypot, phrase blocklist <sup>[17.13.1][17.13.1], [17.13.2][17.13.2]</sup> | 🤔 | ✅ 3 templates <sup>[17.15][17.15]</sup> | 🤔 | ✅ <sup>[17.17][17.17]</sup> | 🤔 | ✅ <sup>[17.19][17.19]</sup> | 30-day API archive, 5 requests/day. Uploaded files excluded. <sup>[17.20][17.20]</sup> |       |       |       |
-| [formX] | Trial <sup>[18.2][18.2]</sup> | ✅ Multiple <sup>[18.3][18.3]</sup> | ✅ ∞ <sup>[18.4][18.4]</sup> | 🤔 | ✅ ∞ <sup>[18.6][18.6]</sup> | 🤔 | ✅ <sup>[18.8][18.8]</sup> | 🤔 | ✅ <sup>[18.10][18.10]</sup> | ✅ Files, images (beta) <sup>[18.11][18.11]</sup> | ✅ <sup>[18.12][18.12]</sup> | ✅ Pattern recognition, Google reCAPTCHA, honeypots <sup>[18.13][18.13]</sup> | ✅ <sup>[18.14][18.14]</sup> | ✅ <sup>[18.15][18.15]</sup> | ✅ Slack, Zapier <sup>[18.16][18.16]</sup> | 🤔 | ✅ Multi-user access <sup>[18.18.1][18.18.1], [18.18.2][18.18.2]</sup> | ✅ <sup>[18.19][18.19]</sup> | Pricing mentions 100 free submissions and a 14-day trial. Terms say 30 days. <sup>[18.20.1][18.20.1], [18.20.2][18.20.2], [18.20.3][18.20.3]</sup> |       |       |       |
-|       [Getform] |            Trial            |   ∞   |   🛠️   |     25      |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
+| [Forminit (formerly Getform)] | Free <sup>[14.2][14.2]</sup> | ✅ Multiple <sup>[14.3][14.3]</sup> | ✅ 1 <sup>[14.4][14.4]</sup> | ✅ 250/month <sup>[14.5][14.5]</sup> | ✅ 1 (account email) <sup>[14.6][14.6]</sup> | ✅ <sup>[14.7.1][14.7.1], [14.7.2][14.7.2]</sup> | ✅ <sup>[14.8][14.8]</sup> | ✅ <sup>[14.9][14.9]</sup> | ⛔ <sup>[14.10][14.10]</sup> | ✅ 25 MB/submission, 100 MB storage <sup>[14.11.1][14.11.1], [14.11.2][14.11.2]</sup> | ✅ Unauthorized submissions flagged as spam <sup>[14.12][14.12]</sup> | ✅ Built-in filters, Cloudflare Turnstile, reCAPTCHA v3, hCaptcha, honeypot <sup>[14.13.1][14.13.1], [14.13.2][14.13.2], [14.13.3][14.13.3]</sup> | ✅ <sup>[14.14][14.14]</sup> | ✅ <sup>[14.15][14.15]</sup> | ✅ Slack, Discord, Zapier, MCP <sup>[14.16.1][14.16.1], [14.16.2][14.16.2]</sup> | ✅ <sup>[14.17][14.17]</sup> | ⛔ <sup>[14.18.1][14.18.1], [14.18.2][14.18.2]</sup> | ✅ <sup>[14.19][14.19]</sup> | ∞ submission history <sup>[14.20][14.20]</sup> |       |       |       |
+| [FormKeep] | Free <sup>[15.2][15.2]</sup> | ✅ ∞ <sup>[15.3][15.3]</sup> | ✅ ∞ <sup>[15.4][15.4]</sup> | ✅ 100/month per account <sup>[15.5.1][15.5.1], [15.5.2][15.5.2]</sup> | ✅ ∞ <sup>[15.6][15.6]</sup> | ✅ <sup>[15.7][15.7]</sup> | ⛔ <sup>[15.8][15.8]</sup> | 🤔 | ⛔ <sup>[15.10][15.10]</sup> | ✅ 10 MB/file, 100 MB storage <sup>[15.11.1][15.11.1], [15.11.2][15.11.2]</sup> | 🤔 | ✅ Turnstile, hCaptcha, reCAPTCHA v2/v3, honeypot <sup>[15.13][15.13]</sup> | ✅ Inbox, CSV export <sup>[15.14][15.14]</sup> | ✅ Instant, custom templates <sup>[15.15][15.15]</sup> | ✅ Claude, ChatGPT, Cursor (MCP) <sup>[15.16][15.16]</sup> | ⛔ <sup>[15.17][15.17]</sup> | ⛔ 1 seat <sup>[15.18][15.18]</sup> | ✅ <sup>[15.19][15.19]</sup> | 30-day history. Spam doesn’t count. Viewing excess submissions requires an upgrade. <sup>[15.20.1][15.20.1], [15.20.2][15.20.2]</sup> |       |       |       |
+| [Formspark] | Free <sup>[16.2][16.2]</sup> | ✅ Multiple <sup>[16.3][16.3]</sup> | ✅ 10 <sup>[16.4][16.4]</sup> | ✅ 250 total, no expiry <sup>[16.5.1][16.5.1], [16.5.2][16.5.2]</sup> | ✅ Team members, verified guests <sup>[16.6][16.6]</sup> | ✅ <sup>[16.7][16.7]</sup> | ✅ <sup>[16.8][16.8]</sup> | ✅ <sup>[16.9][16.9]</sup> | ⛔ <sup>[16.10][16.10]</sup> | ⛔ External file URLs only <sup>[16.11][16.11]</sup> | ✅ Domains, subdomains <sup>[16.12][16.12]</sup> | ✅ Botpoison Classify, Botpoison, Turnstile, hCaptcha, reCAPTCHA v2, custom spam words, customizable honeypot <sup>[16.13.1][16.13.1], [16.13.2][16.13.2], [16.13.3][16.13.3]</sup> | ✅ Analytics, CSV and JSON export <sup>[16.14][16.14]</sup> | ✅ Custom templates, optional threading <sup>[16.15.1][16.15.1], [16.15.2][16.15.2]</sup> | ✅ Slack, Zapier, Make via webhook <sup>[16.16.1][16.16.1], [16.16.2][16.16.2]</sup> | ✅ JSON POST, optional signing, retries <sup>[16.17.1][16.17.1], [16.17.2][16.17.2], [16.17.3][16.17.3]</sup> | ✅ 5 members <sup>[16.18][16.18]</sup> | ✅ <sup>[16.19][16.19]</sup> | Spam doesn’t count. Only the first workspace gets free submissions. <sup>[16.20.1][16.20.1], [16.20.2][16.20.2]</sup> |       |       |       |
+| [Formspree] | Free <sup>[17.2][17.2]</sup> | ✅ ∞ <sup>[17.3.1][17.3.1], [17.3.2][17.3.2]</sup> | ✅ ∞ <sup>[17.4][17.4]</sup> | ✅ 50/month per account <sup>[17.5][17.5]</sup> | ✅ 2 linked, 1 per form <sup>[17.6.1][17.6.1], [17.6.2][17.6.2]</sup> | ✅ <sup>[17.7][17.7]</sup> | ⛔ <sup>[17.8][17.8]</sup> | ✅ <sup>[17.9][17.9]</sup> | ⛔ <sup>[17.10][17.10]</sup> | ⛔ <sup>[17.11][17.11]</sup> | ✅ 1 domain per project, subdomains included <sup>[17.12][17.12]</sup> | ✅ Formshield, reCAPTCHA, custom reCAPTCHA key, honeypot, rate limiting (20 posts/min per form) <sup>[17.13.1][17.13.1], [17.13.2][17.13.2], [17.13.3][17.13.3], [17.13.4][17.13.4]</sup> | ✅ 30-day history <sup>[17.14][17.14]</sup> | ✅ <sup>[17.15][17.15]</sup> | ✅ Discord, Slack, Telegram, WhatsApp <sup>[17.16][17.16]</sup> | ⛔ <sup>[17.17][17.17]</sup> | ⛔ 1 seat <sup>[17.18][17.18]</sup> | ✅ <sup>[17.19][17.19]</sup> | Excess submissions can be reprocessed when quota is available. <sup>[17.20][17.20]</sup> |       |       |       |
+| [FormSubmit] | Free <sup>[18.2][18.2]</sup> | 🤔 | ✅ ∞ <sup>[18.4][18.4]</sup> | ✅ ∞ <sup>[18.5][18.5]</sup> | ✅ Multiple via CC <sup>[18.6][18.6]</sup> | ✅ Optional random endpoint <sup>[18.7][18.7]</sup> | ✅ <sup>[18.8][18.8]</sup> | ✅ <sup>[18.9][18.9]</sup> | ✅ Requires reCAPTCHA, excludes AJAX <sup>[18.10][18.10]</sup> | ✅ 10 MB total per submission <sup>[18.11][18.11]</sup> | 🤔 | ✅ Automatic filtering, reCAPTCHA v2/v3, honeypot, phrase blocklist <sup>[18.13.1][18.13.1], [18.13.2][18.13.2]</sup> | 🤔 | ✅ 3 templates <sup>[18.15][18.15]</sup> | 🤔 | ✅ <sup>[18.17][18.17]</sup> | 🤔 | ✅ <sup>[18.19][18.19]</sup> | 30-day API archive, 5 requests/day. Uploaded files excluded. <sup>[18.20][18.20]</sup> |       |       |       |
+| [formX] | Trial <sup>[19.2][19.2]</sup> | ✅ Multiple <sup>[19.3][19.3]</sup> | ✅ ∞ <sup>[19.4][19.4]</sup> | 🤔 | ✅ ∞ <sup>[19.6][19.6]</sup> | 🤔 | ✅ <sup>[19.8][19.8]</sup> | 🤔 | ✅ <sup>[19.10][19.10]</sup> | ✅ Files, images (beta) <sup>[19.11][19.11]</sup> | ✅ <sup>[19.12][19.12]</sup> | ✅ Pattern recognition, Google reCAPTCHA, honeypots <sup>[19.13][19.13]</sup> | ✅ <sup>[19.14][19.14]</sup> | ✅ <sup>[19.15][19.15]</sup> | ✅ Slack, Zapier <sup>[19.16][19.16]</sup> | 🤔 | ✅ Multi-user access <sup>[19.18.1][19.18.1], [19.18.2][19.18.2]</sup> | ✅ <sup>[19.19][19.19]</sup> | Pricing mentions 100 free submissions and a 14-day trial. Terms say 30 days. <sup>[19.20.1][19.20.1], [19.20.2][19.20.2], [19.20.3][19.20.3]</sup> |       |       |       |
 |       [Heyform] |            Free             |   🛠️   |   ∞   | 20 / month  |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |       [Jamform] | 50 monthly form submissions |   🤔   |   ∞   | 50 / month  |        🤔        |           🛠️           |          ✅           |       ✅        |       ⛔        |         10MB / submission         |        ⛔         |                                       reCAPTCHA, honeypot                                        |       🛠️       |          🛠️          |                       🛠️                        |    ✅     |         🛠️          |     ✅      | 🛠️     |       |       |       |
 |     [KwesForms] |            Free             |   🛠️   |   1   | 100 / month |        🛠️        |           🛠️           |          🛠️           |       🛠️        |       🛠️        |                 🛠️                 |        🛠️         |                                                🛠️                                                 |       🛠️       |          🛠️          |                       🛠️                        |    🛠️     |         🛠️          |     ✅      | 🛠️     |       |       |       |
@@ -145,12 +145,12 @@ I appreciate the support!
 [Formgong]: https://formgong.com/
 [formie]: https://github.com/kierianlee/formie
 [Formify]: https://formify.vercel.app/
+[Forminit (formerly Getform)]: https://forminit.com/
 [FormKeep]: https://formkeep.com/
 [Formspark]: https://www.formspark.io/
 [Formspree]: https://formspree.io/
 [FormSubmit]: https://formsubmit.co/
 [formX]: https://formx.stream/
-[Getform]: https://getform.io/
 [Heyform]: https://heyform.net/
 [Jamform]: https://jamform.com/
 [KwesForms]: https://kwesforms.com/
@@ -436,116 +436,143 @@ I appreciate the support!
 [13.20.1]: https://formgong.com/en/pricing/#features
 [13.20.2]: https://formgong.com/llms.txt#:~:text=a%20form%20can%20delete%20what%20people%20wrote
 
+<!-- Forminit official references -->
+[14.2]: https://forminit.com/pricing/#:~:text=The%20Free%20plan%20includes%20250%20submissions%20per%20month
+[14.3]: https://forminit.com/docs/authorized-domains/#embedded-forms-on-third-party-sites
+[14.4]: https://forminit.com/#:~:text=The%20Free%20plan%20includes%201%20form
+[14.5]: https://forminit.com/pricing/#:~:text=250%20form%20submissions%20per%20month
+[14.6]: https://forminit.com/docs/email-notifications/#to
+[14.7.1]: https://forminit.com/#:~:text=https%3A%2F%2Fforminit.com%2Ff%2F%7Bform_id%7D
+[14.7.2]: https://forminit.com/docs/email-notifications/#to
+[14.8]: https://forminit.com/pricing/#:~:text=Redirect%20users%20to%20custom%20URLs
+[14.9]: https://forminit.com/docs/email-notifications/#reply-to
+[14.10]: https://forminit.com/pricing/#:~:text=Automatic%20reply%20to%20the%20person%20who%20submitted
+[14.11.1]: https://forminit.com/pricing/#:~:text=Up%20to%2025%20MB%20per%20submission
+[14.11.2]: https://forminit.com/pricing/#:~:text=100%20MB%20File%20Storage
+[14.12]: https://forminit.com/docs/authorized-domains/#how-spam-flagging-works
+[14.13.1]: https://forminit.com/pricing/#:~:text=Built-in%20spam%20filtering
+[14.13.2]: https://forminit.com/pricing/#:~:text=Cloudflare%20Turnstile%2C%20reCAPTCHA%20v3%20and%20hCaptcha
+[14.13.3]: https://forminit.com/pricing/#:~:text=Honeypot%20field
+[14.14]: https://forminit.com/#:~:text=Create%20a%20form%20in%20your%20Forminit%20dashboard
+[14.15]: https://forminit.com/docs/email-notifications/#to
+[14.16.1]: https://forminit.com/#:~:text=Zapier%20are%20available%20on%20Free
+[14.16.2]: https://forminit.com/pricing/#:~:text=MCP%20Server
+[14.17]: https://forminit.com/pricing/#:~:text=Signed%20with%20HMAC-SHA256
+[14.18.1]: https://forminit.com/pricing/#:~:text=Guests%20can%20view%20a%20form%27s%20submissions
+[14.18.2]: https://forminit.com/pricing/#:~:text=Owner%2C%20Admin%2C%20Editor%20and%20Guest%20roles
+[14.19]: https://forminit.com/#:~:text=without%20requiring%20you%20to%20maintain%20your%20own%20form%20backend
+[14.20]: https://forminit.com/pricing/#:~:text=unlimited%20submission%20archive
+
 <!-- FormKeep official references -->
-[14.2]: https://formkeep.com/pricing#:~:text=Free%20forever
-[14.3]: https://formkeep.com/setup.md#:~:text=FormKeep%20allows%20cross-origin%20requests%20from%20any%20site
-[14.4]: https://formkeep.com/pricing#:~:text=Unlimited%20forms%20on%20every%20plan
-[14.5.1]: https://formkeep.com/pricing#:~:text=Free%20forever
-[14.5.2]: https://formkeep.com/pricing#:~:text=Limits%20are%20per%20account%2C%20per%20month
-[14.6]: https://support.formkeep.com/docs/can-i-get-notified-when-theres-a-submission/#:~:text=as%20many%20email%20addresses%20as%20you%20like
-[14.7]: https://formkeep.com/features/form-endpoint-api#:~:text=formkeep.com%2Ff%2Fyour-token
-[14.8]: https://formkeep.com/pricing#:~:text=Redirects%20and%20thank-you%20pages
-[14.10]: https://formkeep.com/pricing#:~:text=Autoresponders
-[14.11.1]: https://formkeep.com/pricing#:~:text=Largest%20file
-[14.11.2]: https://formkeep.com/pricing#:~:text=File%20storage
-[14.13]: https://formkeep.com/features/spam-protection#:~:text=Choose%20Cloudflare%20Turnstile
-[14.14]: https://formkeep.com/pricing#:~:text=CSV%20export
-[14.15]: https://formkeep.com/pricing#:~:text=Instant%20email%20notifications
-[14.16]: https://formkeep.com/pricing#:~:text=Claude%2C%20ChatGPT%20and%20Cursor
-[14.17]: https://formkeep.com/pricing#:~:text=Signed%20webhooks%20and%20delivery%20log
-[14.18]: https://formkeep.com/pricing#:~:text=Free%20forever
-[14.19]: https://formkeep.com/features/form-endpoint-api#:~:text=A%20form%20endpoint%20for%20any%20website
-[14.20.1]: https://formkeep.com/pricing#:~:text=Free%20forever
-[14.20.2]: https://formkeep.com/pricing#faq
+[15.2]: https://formkeep.com/pricing#:~:text=Free%20forever
+[15.3]: https://formkeep.com/setup.md#:~:text=FormKeep%20allows%20cross-origin%20requests%20from%20any%20site
+[15.4]: https://formkeep.com/pricing#:~:text=Unlimited%20forms%20on%20every%20plan
+[15.5.1]: https://formkeep.com/pricing#:~:text=Free%20forever
+[15.5.2]: https://formkeep.com/pricing#:~:text=Limits%20are%20per%20account%2C%20per%20month
+[15.6]: https://support.formkeep.com/docs/can-i-get-notified-when-theres-a-submission/#:~:text=as%20many%20email%20addresses%20as%20you%20like
+[15.7]: https://formkeep.com/features/form-endpoint-api#:~:text=formkeep.com%2Ff%2Fyour-token
+[15.8]: https://formkeep.com/pricing#:~:text=Redirects%20and%20thank-you%20pages
+[15.10]: https://formkeep.com/pricing#:~:text=Autoresponders
+[15.11.1]: https://formkeep.com/pricing#:~:text=Largest%20file
+[15.11.2]: https://formkeep.com/pricing#:~:text=File%20storage
+[15.13]: https://formkeep.com/features/spam-protection#:~:text=Choose%20Cloudflare%20Turnstile
+[15.14]: https://formkeep.com/pricing#:~:text=CSV%20export
+[15.15]: https://formkeep.com/pricing#:~:text=Instant%20email%20notifications
+[15.16]: https://formkeep.com/pricing#:~:text=Claude%2C%20ChatGPT%20and%20Cursor
+[15.17]: https://formkeep.com/pricing#:~:text=Signed%20webhooks%20and%20delivery%20log
+[15.18]: https://formkeep.com/pricing#:~:text=Free%20forever
+[15.19]: https://formkeep.com/features/form-endpoint-api#:~:text=A%20form%20endpoint%20for%20any%20website
+[15.20.1]: https://formkeep.com/pricing#:~:text=Free%20forever
+[15.20.2]: https://formkeep.com/pricing#faq
 
 <!-- Formspark official references -->
-[15.2]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
-[15.3]: https://documentation.formspark.io/setup/spam-protection.html#allowed-domains
-[15.4]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
-[15.5.1]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
-[15.5.2]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#how-submissions-are-counted
-[15.6]: https://documentation.formspark.io/dashboard/email-notification-settings.html#recipients
-[15.7]: https://documentation.formspark.io/setup/#getting-your-form-id
-[15.8]: https://documentation.formspark.io/customization/redirection.html#specifying-a-custom-redirect-url
-[15.9]: https://documentation.formspark.io/customization/direct-replies.html#direct-replies
-[15.10]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
-[15.11]: https://documentation.formspark.io/setup/file-uploads.html#file-uploads
-[15.12]: https://documentation.formspark.io/setup/spam-protection.html#allowed-domains
-[15.13.1]: https://documentation.formspark.io/setup/spam-protection.html#automatic-spam-filtering
-[15.13.2]: https://documentation.formspark.io/setup/spam-protection.html#which-should-i-pick
-[15.13.3]: https://documentation.formspark.io/setup/spam-protection.html#custom-honeypot
-[15.14]: https://formspark.io/pricing/#:~:text=Exports%20(CSV%20and%20JSON)
-[15.15.1]: https://formspark.io/pricing/#:~:text=Custom%20email%20templates
-[15.15.2]: https://documentation.formspark.io/dashboard/email-notification-settings.html#threading
-[15.16.1]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
-[15.16.2]: https://documentation.formspark.io/integration/make.html#make
-[15.17.1]: https://documentation.formspark.io/integration/webhooks.html#payload-format
-[15.17.2]: https://documentation.formspark.io/integration/webhooks.html#signature-verification
-[15.17.3]: https://documentation.formspark.io/integration/webhooks.html#retries
-[15.18]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#team-members
-[15.19]: https://documentation.formspark.io/#about
-[15.20.1]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#how-submissions-are-counted
-[15.20.2]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#everything-is-per-workspace
+[16.2]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
+[16.3]: https://documentation.formspark.io/setup/spam-protection.html#allowed-domains
+[16.4]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
+[16.5.1]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
+[16.5.2]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#how-submissions-are-counted
+[16.6]: https://documentation.formspark.io/dashboard/email-notification-settings.html#recipients
+[16.7]: https://documentation.formspark.io/setup/#getting-your-form-id
+[16.8]: https://documentation.formspark.io/customization/redirection.html#specifying-a-custom-redirect-url
+[16.9]: https://documentation.formspark.io/customization/direct-replies.html#direct-replies
+[16.10]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
+[16.11]: https://documentation.formspark.io/setup/file-uploads.html#file-uploads
+[16.12]: https://documentation.formspark.io/setup/spam-protection.html#allowed-domains
+[16.13.1]: https://documentation.formspark.io/setup/spam-protection.html#automatic-spam-filtering
+[16.13.2]: https://documentation.formspark.io/setup/spam-protection.html#which-should-i-pick
+[16.13.3]: https://documentation.formspark.io/setup/spam-protection.html#custom-honeypot
+[16.14]: https://formspark.io/pricing/#:~:text=Exports%20(CSV%20and%20JSON)
+[16.15.1]: https://formspark.io/pricing/#:~:text=Custom%20email%20templates
+[16.15.2]: https://documentation.formspark.io/dashboard/email-notification-settings.html#threading
+[16.16.1]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#what-each-plan-includes
+[16.16.2]: https://documentation.formspark.io/integration/make.html#make
+[16.17.1]: https://documentation.formspark.io/integration/webhooks.html#payload-format
+[16.17.2]: https://documentation.formspark.io/integration/webhooks.html#signature-verification
+[16.17.3]: https://documentation.formspark.io/integration/webhooks.html#retries
+[16.18]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#team-members
+[16.19]: https://documentation.formspark.io/#about
+[16.20.1]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#how-submissions-are-counted
+[16.20.2]: https://documentation.formspark.io/troubleshooting/limits-and-plans.html#everything-is-per-workspace
 
 <!-- Formspree official references -->
-[16.2]: https://help.formspree.io/articles/account-management/account-limits
-[16.3.1]: https://help.formspree.io/articles/account-management/account-limits
-[16.3.2]: https://help.formspree.io/articles/form-and-project-settings/getting-started-with-projects
-[16.4]: https://help.formspree.io/articles/account-management/account-limits
-[16.5]: https://help.formspree.io/articles/account-management/account-limits
-[16.6.1]: https://help.formspree.io/articles/account-management/account-limits
-[16.6.2]: https://formspree.io/plans#:~:text=Multiple%20To%20Emails
-[16.7]: https://formspree.io/plans#:~:text=Private%20Emails
-[16.8]: https://help.formspree.io/articles/form-and-project-settings/thank-you-redirect
-[16.9]: https://help.formspree.io/articles/building-your-form/email-reply-to-address
-[16.10]: https://formspree.io/plans#:~:text=Autoresponses
-[16.11]: https://formspree.io/plans#:~:text=File%20Uploads
-[16.12]: https://help.formspree.io/articles/form-and-project-settings/restrict-to-domain
-[16.13.1]: https://formspree.io/plans#:~:text=Basic%20Spam%20Filtering
-[16.13.2]: https://formspree.io/plans#:~:text=Custom%20reCAPTCHA
-[16.13.3]: https://help.formspree.io/articles/building-your-form/honeypot-spam-filtering
-[16.13.4]: https://help.formspree.io/articles/form-and-project-settings/system-limits
-[16.14]: https://help.formspree.io/articles/account-management/account-limits
-[16.15]: https://formspree.io/plans#plugins
-[16.16]: https://formspree.io/plans#plugins
-[16.17]: https://help.formspree.io/articles/plugins/webhooks
-[16.18]: https://formspree.io/plans#:~:text=Team%20Members
-[16.19]: https://help.formspree.io/articles/building-your-form/building-an-html-form
-[16.20]: https://help.formspree.io/articles/form-and-project-settings/over-limit-submissions
+[17.2]: https://help.formspree.io/articles/account-management/account-limits
+[17.3.1]: https://help.formspree.io/articles/account-management/account-limits
+[17.3.2]: https://help.formspree.io/articles/form-and-project-settings/getting-started-with-projects
+[17.4]: https://help.formspree.io/articles/account-management/account-limits
+[17.5]: https://help.formspree.io/articles/account-management/account-limits
+[17.6.1]: https://help.formspree.io/articles/account-management/account-limits
+[17.6.2]: https://formspree.io/plans#:~:text=Multiple%20To%20Emails
+[17.7]: https://formspree.io/plans#:~:text=Private%20Emails
+[17.8]: https://help.formspree.io/articles/form-and-project-settings/thank-you-redirect
+[17.9]: https://help.formspree.io/articles/building-your-form/email-reply-to-address
+[17.10]: https://formspree.io/plans#:~:text=Autoresponses
+[17.11]: https://formspree.io/plans#:~:text=File%20Uploads
+[17.12]: https://help.formspree.io/articles/form-and-project-settings/restrict-to-domain
+[17.13.1]: https://formspree.io/plans#:~:text=Basic%20Spam%20Filtering
+[17.13.2]: https://formspree.io/plans#:~:text=Custom%20reCAPTCHA
+[17.13.3]: https://help.formspree.io/articles/building-your-form/honeypot-spam-filtering
+[17.13.4]: https://help.formspree.io/articles/form-and-project-settings/system-limits
+[17.14]: https://help.formspree.io/articles/account-management/account-limits
+[17.15]: https://formspree.io/plans#plugins
+[17.16]: https://formspree.io/plans#plugins
+[17.17]: https://help.formspree.io/articles/plugins/webhooks
+[17.18]: https://formspree.io/plans#:~:text=Team%20Members
+[17.19]: https://help.formspree.io/articles/building-your-form/building-an-html-form
+[17.20]: https://help.formspree.io/articles/form-and-project-settings/over-limit-submissions
 
 <!-- FormSubmit official references -->
-[17.2]: https://formsubmit.co/#:~:text=Setup%20is%20easy%20and%20free
-[17.4]: https://formsubmit.co/documentation#:~:text=Unlimited%20forms%20and%20submissions
-[17.5]: https://formsubmit.co/documentation#:~:text=Unlimited%20forms%20and%20submissions
-[17.6]: https://formsubmit.co/documentation#:~:text=If%20you%20want%20to%20CC%20multiple%20email%20addresses
-[17.7]: https://formsubmit.co/documentation#:~:text=Invisible%20emails
-[17.8]: https://formsubmit.co/documentation#:~:text=_next
-[17.9]: https://formsubmit.co/documentation#:~:text=_replyto
-[17.10]: https://formsubmit.co/documentation#:~:text=_autoresponse
-[17.11]: https://formsubmit.co/documentation#:~:text=You%20can%20use%20several%20file%20input%20fields
-[17.13.1]: https://formsubmit.co/help#:~:text=What%20are%20you%20doing%20to%20prevent%20spam
-[17.13.2]: https://formsubmit.co/documentation#:~:text=_blacklist
-[17.15]: https://formsubmit.co/documentation#:~:text=_template
-[17.17]: https://formsubmit.co/documentation#:~:text=_webhook
-[17.19]: https://formsubmit.co/#:~:text=No%20PHP
-[17.20]: https://formsubmit.co/documentation#:~:text=Access%20to%20submissions%20archive
+[18.2]: https://formsubmit.co/#:~:text=Setup%20is%20easy%20and%20free
+[18.4]: https://formsubmit.co/documentation#:~:text=Unlimited%20forms%20and%20submissions
+[18.5]: https://formsubmit.co/documentation#:~:text=Unlimited%20forms%20and%20submissions
+[18.6]: https://formsubmit.co/documentation#:~:text=If%20you%20want%20to%20CC%20multiple%20email%20addresses
+[18.7]: https://formsubmit.co/documentation#:~:text=Invisible%20emails
+[18.8]: https://formsubmit.co/documentation#:~:text=_next
+[18.9]: https://formsubmit.co/documentation#:~:text=_replyto
+[18.10]: https://formsubmit.co/documentation#:~:text=_autoresponse
+[18.11]: https://formsubmit.co/documentation#:~:text=You%20can%20use%20several%20file%20input%20fields
+[18.13.1]: https://formsubmit.co/help#:~:text=What%20are%20you%20doing%20to%20prevent%20spam
+[18.13.2]: https://formsubmit.co/documentation#:~:text=_blacklist
+[18.15]: https://formsubmit.co/documentation#:~:text=_template
+[18.17]: https://formsubmit.co/documentation#:~:text=_webhook
+[18.19]: https://formsubmit.co/#:~:text=No%20PHP
+[18.20]: https://formsubmit.co/documentation#:~:text=Access%20to%20submissions%20archive
 
 <!-- formX official references -->
-[18.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
-[18.3]: https://formx.stream/features.html#actions
-[18.4]: https://formx.stream/pricing.html#:~:text=Unlimited%20Forms
-[18.6]: https://docs.formx.stream/guides/adding-email-ids-to-get-notified
-[18.8]: https://docs.formx.stream/guides/configuring-redirection-from-forms
-[18.10]: https://docs.formx.stream/guides/enabling-auto-responder-emails
-[18.11]: https://formx.stream/features.html#collect
-[18.12]: https://docs.formx.stream/guides/setting-up-domain-validation
-[18.13]: https://formx.stream/features.html#collect
-[18.14]: https://docs.formx.stream/guides/using-the-formx-dashboard
-[18.15]: https://formx.stream/features.html#notifications
-[18.16]: https://formx.stream/features.html#collaborate
-[18.18.1]: https://formx.stream/pricing.html#:~:text=Multi%20User%20Access%20Management
-[18.18.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
-[18.19]: https://formx.stream/#:~:text=Best%20suited%20for%20static%20sites
-[18.20.1]: https://formx.stream/pricing.html#:~:text=100%20form%20submissions
-[18.20.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
-[18.20.3]: https://formx.stream/terms.html#:~:text=free%20trial%20for%2030%20days
+[19.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
+[19.3]: https://formx.stream/features.html#actions
+[19.4]: https://formx.stream/pricing.html#:~:text=Unlimited%20Forms
+[19.6]: https://docs.formx.stream/guides/adding-email-ids-to-get-notified
+[19.8]: https://docs.formx.stream/guides/configuring-redirection-from-forms
+[19.10]: https://docs.formx.stream/guides/enabling-auto-responder-emails
+[19.11]: https://formx.stream/features.html#collect
+[19.12]: https://docs.formx.stream/guides/setting-up-domain-validation
+[19.13]: https://formx.stream/features.html#collect
+[19.14]: https://docs.formx.stream/guides/using-the-formx-dashboard
+[19.15]: https://formx.stream/features.html#notifications
+[19.16]: https://formx.stream/features.html#collaborate
+[19.18.1]: https://formx.stream/pricing.html#:~:text=Multi%20User%20Access%20Management
+[19.18.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
+[19.19]: https://formx.stream/#:~:text=Best%20suited%20for%20static%20sites
+[19.20.1]: https://formx.stream/pricing.html#:~:text=100%20form%20submissions
+[19.20.2]: https://formx.stream/pricing.html#:~:text=access%20to%20all%20the%20features%20of%20formX%20for%2014%20days
+[19.20.3]: https://formx.stream/terms.html#:~:text=free%20trial%20for%2030%20days
